@@ -1,0 +1,4 @@
+# Runtime logs (generated during failover simulations)
+*.log
+failover_simulation_results.txt
+failover_simulation_results_20s.txt

@@ -1,0 +1,75 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: redis-demo-app-config
+data:
+  app.py: |
+    import time
+    import os
+    from redis.sentinel import Sentinel
+    
+    sentinel_host = os.environ.get('SENTINEL_HOST', 'redis-sentinel-svc')
+    sentinel_port = int(os.environ.get('SENTINEL_PORT', 26379))
+    master_name = os.environ.get('MASTER_NAME', 'mymaster')
+    
+    print(f"Connecting to Sentinel at {sentinel_host}:{sentinel_port}...", flush=True)
+    sentinel = Sentinel([(sentinel_host, sentinel_port)], socket_timeout=5)
+    
+    counter = 0
+    while True:
+        try:
+            # 1. Ask Sentinel who the Master is and get a connection
+            master = sentinel.master_for(master_name, socket_timeout=5)
+            
+            counter += 1
+            key = f"message-{counter}"
+            value = f"Hello from k8s at {time.ctime()}"
+            
+            # 2. Write data directly to the Master
+            master.set(key, value)
+            print(f"Wrote to Master -> {key}: {value}", flush=True)
+            
+            # 3. Ask Sentinel for a Replica and read the data back
+            replica = sentinel.slave_for(master_name, socket_timeout=5)
+            read_value = replica.get(key)
+            print(f"Read from Replica -> {key}: {read_value.decode('utf-8') if read_value else 'None'}", flush=True)
+            print("-" * 40, flush=True)
+            
+        except Exception as e:
+            print(f"Error connecting/writing to Redis: {e}", flush=True)
+            
+        time.sleep(3)
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: redis-demo-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: redis-demo-app
+  template:
+    metadata:
+      labels:
+        app: redis-demo-app
+    spec:
+      containers:
+        - name: python-app
+          image: python:3.9-alpine
+          command:
+            - /bin/sh
+            - -c
+            - "pip install redis && python /app/app.py"
+          env:
+            - name: SENTINEL_HOST
+              value: "redis-sentinel-svc"
+            - name: SENTINEL_PORT
+              value: "26379"
+          volumeMounts:
+            - name: script-volume
+              mountPath: /app
+      volumes:
+        - name: script-volume
+          configMap:
+            name: redis-demo-app-config

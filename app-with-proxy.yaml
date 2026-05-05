@@ -1,0 +1,112 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: haproxy-redis-config
+data:
+  haproxy.cfg: |
+    global
+        maxconn 1000
+        log stdout format raw local0 debug
+    
+    defaults
+        mode tcp
+        log global
+        option tcplog
+        timeout connect 5s
+        timeout client 1m
+        timeout server 1m
+        # THIS is what holds the request during failover!
+        timeout queue 25s 
+    
+    frontend redis-local
+        bind 127.0.0.1:6379
+        default_backend redis-master
+    
+    backend redis-master
+        mode tcp
+        option tcp-check
+        tcp-check send PING\r\n
+        tcp-check expect string +PONG
+        tcp-check send info\ replication\r\n
+        tcp-check expect string role:master
+        tcp-check send QUIT\r\n
+        tcp-check expect string +OK
+        
+        # Check all nodes. Only the current master will pass the "role:master" check.
+        server node-0 redis-node-0.redis-headless-svc:6379 check inter 1s fall 2 rise 2
+        server node-1 redis-node-1.redis-headless-svc:6379 check inter 1s fall 2 rise 2
+        server node-2 redis-node-2.redis-headless-svc:6379 check inter 1s fall 2 rise 2
+
+---
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: dumb-app-config
+data:
+  app.py: |
+    import time
+    import redis
+    
+    print("Connecting blindly to localhost:6379...", flush=True)
+    # The app has NO IDEA about Sentinel or Cluster topology!
+    r = redis.Redis(host='127.0.0.1', port=6379, socket_timeout=20)
+    
+    counter = 0
+    while True:
+        try:
+            counter += 1
+            key = f"proxy-message-{counter}"
+            value = f"Data via sidecar at {time.ctime()}"
+            
+            r.set(key, value)
+            print(f"SUCCESS: Wrote -> {key}: {value}", flush=True)
+            
+            read_value = r.get(key)
+            print(f"SUCCESS: Read -> {key}: {read_value.decode('utf-8') if read_value else 'None'}", flush=True)
+            print("-" * 40, flush=True)
+            
+        except Exception as e:
+            print(f"ERROR: Application experienced an error: {e}", flush=True)
+            
+        time.sleep(3)
+
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: proxy-demo-app
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: proxy-demo-app
+  template:
+    metadata:
+      labels:
+        app: proxy-demo-app
+    spec:
+      containers:
+        # Container 1: The dumb application
+        - name: app
+          image: python:3.9-alpine
+          command:
+            - /bin/sh
+            - -c
+            - "pip install redis && python /app/app.py"
+          volumeMounts:
+            - name: script-volume
+              mountPath: /app
+              
+        # Container 2: The Sidecar Proxy
+        - name: proxy
+          image: haproxy:2.8-alpine
+          volumeMounts:
+            - name: haproxy-config
+              mountPath: /usr/local/etc/haproxy
+      volumes:
+        - name: script-volume
+          configMap:
+            name: dumb-app-config
+        - name: haproxy-config
+          configMap:
+            name: haproxy-redis-config
