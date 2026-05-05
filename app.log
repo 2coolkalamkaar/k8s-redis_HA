@@ -1,0 +1,1734 @@
+Collecting redis
+  Downloading redis-7.0.1-py3-none-any.whl (339 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 339.9/339.9 kB 11.7 MB/s eta 0:00:00
+Collecting async-timeout>=4.0.3
+  Downloading async_timeout-5.0.1-py3-none-any.whl (6.2 kB)
+Installing collected packages: async-timeout, redis
+Successfully installed async-timeout-5.0.1 redis-7.0.1
+WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv
+
+[notice] A new release of pip is available: 23.0.1 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
+Connecting blindly to localhost:6379...
+SUCCESS: Wrote -> proxy-message-1: Data via sidecar at Tue May  5 10:42:38 2026
+SUCCESS: Read -> proxy-message-1: Data via sidecar at Tue May  5 10:42:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-2: Data via sidecar at Tue May  5 10:42:41 2026
+SUCCESS: Read -> proxy-message-2: Data via sidecar at Tue May  5 10:42:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-3: Data via sidecar at Tue May  5 10:42:44 2026
+SUCCESS: Read -> proxy-message-3: Data via sidecar at Tue May  5 10:42:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-4: Data via sidecar at Tue May  5 10:42:47 2026
+SUCCESS: Read -> proxy-message-4: Data via sidecar at Tue May  5 10:42:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-5: Data via sidecar at Tue May  5 10:42:50 2026
+SUCCESS: Read -> proxy-message-5: Data via sidecar at Tue May  5 10:42:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-6: Data via sidecar at Tue May  5 10:42:53 2026
+SUCCESS: Read -> proxy-message-6: Data via sidecar at Tue May  5 10:42:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-7: Data via sidecar at Tue May  5 10:42:56 2026
+SUCCESS: Read -> proxy-message-7: Data via sidecar at Tue May  5 10:42:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-8: Data via sidecar at Tue May  5 10:42:59 2026
+SUCCESS: Read -> proxy-message-8: Data via sidecar at Tue May  5 10:42:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-9: Data via sidecar at Tue May  5 10:43:02 2026
+SUCCESS: Read -> proxy-message-9: Data via sidecar at Tue May  5 10:43:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-10: Data via sidecar at Tue May  5 10:43:05 2026
+SUCCESS: Read -> proxy-message-10: Data via sidecar at Tue May  5 10:43:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-11: Data via sidecar at Tue May  5 10:43:08 2026
+SUCCESS: Read -> proxy-message-11: Data via sidecar at Tue May  5 10:43:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-12: Data via sidecar at Tue May  5 10:43:11 2026
+SUCCESS: Read -> proxy-message-12: Data via sidecar at Tue May  5 10:43:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-13: Data via sidecar at Tue May  5 10:43:14 2026
+SUCCESS: Read -> proxy-message-13: Data via sidecar at Tue May  5 10:43:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-14: Data via sidecar at Tue May  5 10:43:17 2026
+SUCCESS: Read -> proxy-message-14: Data via sidecar at Tue May  5 10:43:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-15: Data via sidecar at Tue May  5 10:43:20 2026
+SUCCESS: Read -> proxy-message-15: Data via sidecar at Tue May  5 10:43:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-16: Data via sidecar at Tue May  5 10:43:23 2026
+SUCCESS: Read -> proxy-message-16: Data via sidecar at Tue May  5 10:43:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-17: Data via sidecar at Tue May  5 10:43:26 2026
+SUCCESS: Read -> proxy-message-17: Data via sidecar at Tue May  5 10:43:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-18: Data via sidecar at Tue May  5 10:43:29 2026
+SUCCESS: Read -> proxy-message-18: Data via sidecar at Tue May  5 10:43:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-19: Data via sidecar at Tue May  5 10:43:32 2026
+SUCCESS: Read -> proxy-message-19: Data via sidecar at Tue May  5 10:43:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-20: Data via sidecar at Tue May  5 10:43:35 2026
+SUCCESS: Read -> proxy-message-20: Data via sidecar at Tue May  5 10:43:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-21: Data via sidecar at Tue May  5 10:43:38 2026
+SUCCESS: Read -> proxy-message-21: Data via sidecar at Tue May  5 10:43:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-22: Data via sidecar at Tue May  5 10:43:41 2026
+SUCCESS: Read -> proxy-message-22: Data via sidecar at Tue May  5 10:43:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-23: Data via sidecar at Tue May  5 10:43:44 2026
+SUCCESS: Read -> proxy-message-23: Data via sidecar at Tue May  5 10:43:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-24: Data via sidecar at Tue May  5 10:43:47 2026
+SUCCESS: Read -> proxy-message-24: Data via sidecar at Tue May  5 10:43:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-25: Data via sidecar at Tue May  5 10:43:50 2026
+SUCCESS: Read -> proxy-message-25: Data via sidecar at Tue May  5 10:43:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-26: Data via sidecar at Tue May  5 10:43:53 2026
+SUCCESS: Read -> proxy-message-26: Data via sidecar at Tue May  5 10:43:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-27: Data via sidecar at Tue May  5 10:43:56 2026
+SUCCESS: Read -> proxy-message-27: Data via sidecar at Tue May  5 10:43:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-28: Data via sidecar at Tue May  5 10:43:59 2026
+SUCCESS: Read -> proxy-message-28: Data via sidecar at Tue May  5 10:43:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-29: Data via sidecar at Tue May  5 10:44:02 2026
+SUCCESS: Read -> proxy-message-29: Data via sidecar at Tue May  5 10:44:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-30: Data via sidecar at Tue May  5 10:44:05 2026
+SUCCESS: Read -> proxy-message-30: Data via sidecar at Tue May  5 10:44:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-31: Data via sidecar at Tue May  5 10:44:08 2026
+SUCCESS: Read -> proxy-message-31: Data via sidecar at Tue May  5 10:44:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-32: Data via sidecar at Tue May  5 10:44:11 2026
+SUCCESS: Read -> proxy-message-32: Data via sidecar at Tue May  5 10:44:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-33: Data via sidecar at Tue May  5 10:44:14 2026
+SUCCESS: Read -> proxy-message-33: Data via sidecar at Tue May  5 10:44:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-34: Data via sidecar at Tue May  5 10:44:17 2026
+SUCCESS: Read -> proxy-message-34: Data via sidecar at Tue May  5 10:44:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-35: Data via sidecar at Tue May  5 10:44:20 2026
+SUCCESS: Read -> proxy-message-35: Data via sidecar at Tue May  5 10:44:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-36: Data via sidecar at Tue May  5 10:44:23 2026
+SUCCESS: Read -> proxy-message-36: Data via sidecar at Tue May  5 10:44:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-37: Data via sidecar at Tue May  5 10:44:26 2026
+SUCCESS: Read -> proxy-message-37: Data via sidecar at Tue May  5 10:44:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-38: Data via sidecar at Tue May  5 10:44:29 2026
+SUCCESS: Read -> proxy-message-38: Data via sidecar at Tue May  5 10:44:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-39: Data via sidecar at Tue May  5 10:44:32 2026
+SUCCESS: Read -> proxy-message-39: Data via sidecar at Tue May  5 10:44:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-40: Data via sidecar at Tue May  5 10:44:35 2026
+SUCCESS: Read -> proxy-message-40: Data via sidecar at Tue May  5 10:44:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-41: Data via sidecar at Tue May  5 10:44:38 2026
+SUCCESS: Read -> proxy-message-41: Data via sidecar at Tue May  5 10:44:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-42: Data via sidecar at Tue May  5 10:44:41 2026
+SUCCESS: Read -> proxy-message-42: Data via sidecar at Tue May  5 10:44:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-43: Data via sidecar at Tue May  5 10:44:44 2026
+SUCCESS: Read -> proxy-message-43: Data via sidecar at Tue May  5 10:44:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-44: Data via sidecar at Tue May  5 10:44:47 2026
+SUCCESS: Read -> proxy-message-44: Data via sidecar at Tue May  5 10:44:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-45: Data via sidecar at Tue May  5 10:44:50 2026
+SUCCESS: Read -> proxy-message-45: Data via sidecar at Tue May  5 10:44:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-46: Data via sidecar at Tue May  5 10:44:53 2026
+SUCCESS: Read -> proxy-message-46: Data via sidecar at Tue May  5 10:44:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-47: Data via sidecar at Tue May  5 10:44:56 2026
+SUCCESS: Read -> proxy-message-47: Data via sidecar at Tue May  5 10:44:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-48: Data via sidecar at Tue May  5 10:44:59 2026
+SUCCESS: Read -> proxy-message-48: Data via sidecar at Tue May  5 10:44:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-49: Data via sidecar at Tue May  5 10:45:02 2026
+SUCCESS: Read -> proxy-message-49: Data via sidecar at Tue May  5 10:45:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-50: Data via sidecar at Tue May  5 10:45:05 2026
+SUCCESS: Read -> proxy-message-50: Data via sidecar at Tue May  5 10:45:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-51: Data via sidecar at Tue May  5 10:45:08 2026
+SUCCESS: Read -> proxy-message-51: Data via sidecar at Tue May  5 10:45:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-52: Data via sidecar at Tue May  5 10:45:11 2026
+SUCCESS: Read -> proxy-message-52: Data via sidecar at Tue May  5 10:45:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-53: Data via sidecar at Tue May  5 10:45:14 2026
+SUCCESS: Read -> proxy-message-53: Data via sidecar at Tue May  5 10:45:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-54: Data via sidecar at Tue May  5 10:45:17 2026
+SUCCESS: Read -> proxy-message-54: Data via sidecar at Tue May  5 10:45:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-55: Data via sidecar at Tue May  5 10:45:20 2026
+SUCCESS: Read -> proxy-message-55: Data via sidecar at Tue May  5 10:45:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-56: Data via sidecar at Tue May  5 10:45:23 2026
+SUCCESS: Read -> proxy-message-56: Data via sidecar at Tue May  5 10:45:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-57: Data via sidecar at Tue May  5 10:45:26 2026
+SUCCESS: Read -> proxy-message-57: Data via sidecar at Tue May  5 10:45:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-58: Data via sidecar at Tue May  5 10:45:29 2026
+SUCCESS: Read -> proxy-message-58: Data via sidecar at Tue May  5 10:45:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-59: Data via sidecar at Tue May  5 10:45:32 2026
+SUCCESS: Read -> proxy-message-59: Data via sidecar at Tue May  5 10:45:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-60: Data via sidecar at Tue May  5 10:45:35 2026
+SUCCESS: Read -> proxy-message-60: Data via sidecar at Tue May  5 10:45:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-61: Data via sidecar at Tue May  5 10:45:38 2026
+SUCCESS: Read -> proxy-message-61: Data via sidecar at Tue May  5 10:45:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-62: Data via sidecar at Tue May  5 10:45:41 2026
+SUCCESS: Read -> proxy-message-62: Data via sidecar at Tue May  5 10:45:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-63: Data via sidecar at Tue May  5 10:45:44 2026
+SUCCESS: Read -> proxy-message-63: Data via sidecar at Tue May  5 10:45:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-64: Data via sidecar at Tue May  5 10:45:47 2026
+SUCCESS: Read -> proxy-message-64: Data via sidecar at Tue May  5 10:45:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-65: Data via sidecar at Tue May  5 10:45:50 2026
+SUCCESS: Read -> proxy-message-65: Data via sidecar at Tue May  5 10:45:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-66: Data via sidecar at Tue May  5 10:45:53 2026
+SUCCESS: Read -> proxy-message-66: Data via sidecar at Tue May  5 10:45:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-67: Data via sidecar at Tue May  5 10:45:56 2026
+SUCCESS: Read -> proxy-message-67: Data via sidecar at Tue May  5 10:45:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-68: Data via sidecar at Tue May  5 10:45:59 2026
+SUCCESS: Read -> proxy-message-68: Data via sidecar at Tue May  5 10:45:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-69: Data via sidecar at Tue May  5 10:46:02 2026
+SUCCESS: Read -> proxy-message-69: Data via sidecar at Tue May  5 10:46:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-70: Data via sidecar at Tue May  5 10:46:05 2026
+SUCCESS: Read -> proxy-message-70: Data via sidecar at Tue May  5 10:46:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-71: Data via sidecar at Tue May  5 10:46:08 2026
+SUCCESS: Read -> proxy-message-71: Data via sidecar at Tue May  5 10:46:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-72: Data via sidecar at Tue May  5 10:46:11 2026
+SUCCESS: Read -> proxy-message-72: Data via sidecar at Tue May  5 10:46:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-73: Data via sidecar at Tue May  5 10:46:14 2026
+SUCCESS: Read -> proxy-message-73: Data via sidecar at Tue May  5 10:46:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-74: Data via sidecar at Tue May  5 10:46:17 2026
+SUCCESS: Read -> proxy-message-74: Data via sidecar at Tue May  5 10:46:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-75: Data via sidecar at Tue May  5 10:46:20 2026
+SUCCESS: Read -> proxy-message-75: Data via sidecar at Tue May  5 10:46:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-76: Data via sidecar at Tue May  5 10:46:23 2026
+SUCCESS: Read -> proxy-message-76: Data via sidecar at Tue May  5 10:46:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-77: Data via sidecar at Tue May  5 10:46:26 2026
+SUCCESS: Read -> proxy-message-77: Data via sidecar at Tue May  5 10:46:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-78: Data via sidecar at Tue May  5 10:46:29 2026
+SUCCESS: Read -> proxy-message-78: Data via sidecar at Tue May  5 10:46:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-79: Data via sidecar at Tue May  5 10:46:32 2026
+SUCCESS: Read -> proxy-message-79: Data via sidecar at Tue May  5 10:46:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-80: Data via sidecar at Tue May  5 10:46:35 2026
+SUCCESS: Read -> proxy-message-80: Data via sidecar at Tue May  5 10:46:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-81: Data via sidecar at Tue May  5 10:46:38 2026
+SUCCESS: Read -> proxy-message-81: Data via sidecar at Tue May  5 10:46:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-82: Data via sidecar at Tue May  5 10:46:41 2026
+SUCCESS: Read -> proxy-message-82: Data via sidecar at Tue May  5 10:46:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-83: Data via sidecar at Tue May  5 10:46:45 2026
+SUCCESS: Read -> proxy-message-83: Data via sidecar at Tue May  5 10:46:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-84: Data via sidecar at Tue May  5 10:46:48 2026
+SUCCESS: Read -> proxy-message-84: Data via sidecar at Tue May  5 10:46:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-85: Data via sidecar at Tue May  5 10:46:51 2026
+SUCCESS: Read -> proxy-message-85: Data via sidecar at Tue May  5 10:46:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-86: Data via sidecar at Tue May  5 10:46:54 2026
+SUCCESS: Read -> proxy-message-86: Data via sidecar at Tue May  5 10:46:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-87: Data via sidecar at Tue May  5 10:46:57 2026
+SUCCESS: Read -> proxy-message-87: Data via sidecar at Tue May  5 10:46:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-88: Data via sidecar at Tue May  5 10:47:00 2026
+SUCCESS: Read -> proxy-message-88: Data via sidecar at Tue May  5 10:47:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-89: Data via sidecar at Tue May  5 10:47:03 2026
+SUCCESS: Read -> proxy-message-89: Data via sidecar at Tue May  5 10:47:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-90: Data via sidecar at Tue May  5 10:47:06 2026
+SUCCESS: Read -> proxy-message-90: Data via sidecar at Tue May  5 10:47:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-91: Data via sidecar at Tue May  5 10:47:09 2026
+SUCCESS: Read -> proxy-message-91: Data via sidecar at Tue May  5 10:47:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-92: Data via sidecar at Tue May  5 10:47:12 2026
+SUCCESS: Read -> proxy-message-92: Data via sidecar at Tue May  5 10:47:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-93: Data via sidecar at Tue May  5 10:47:15 2026
+SUCCESS: Read -> proxy-message-93: Data via sidecar at Tue May  5 10:47:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-94: Data via sidecar at Tue May  5 10:47:18 2026
+SUCCESS: Read -> proxy-message-94: Data via sidecar at Tue May  5 10:47:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-95: Data via sidecar at Tue May  5 10:47:21 2026
+SUCCESS: Read -> proxy-message-95: Data via sidecar at Tue May  5 10:47:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-96: Data via sidecar at Tue May  5 10:47:24 2026
+SUCCESS: Read -> proxy-message-96: Data via sidecar at Tue May  5 10:47:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-97: Data via sidecar at Tue May  5 10:47:27 2026
+SUCCESS: Read -> proxy-message-97: Data via sidecar at Tue May  5 10:47:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-98: Data via sidecar at Tue May  5 10:47:30 2026
+SUCCESS: Read -> proxy-message-98: Data via sidecar at Tue May  5 10:47:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-99: Data via sidecar at Tue May  5 10:47:33 2026
+SUCCESS: Read -> proxy-message-99: Data via sidecar at Tue May  5 10:47:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-100: Data via sidecar at Tue May  5 10:47:36 2026
+SUCCESS: Read -> proxy-message-100: Data via sidecar at Tue May  5 10:47:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-101: Data via sidecar at Tue May  5 10:47:39 2026
+SUCCESS: Read -> proxy-message-101: Data via sidecar at Tue May  5 10:47:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-102: Data via sidecar at Tue May  5 10:47:42 2026
+SUCCESS: Read -> proxy-message-102: Data via sidecar at Tue May  5 10:47:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-103: Data via sidecar at Tue May  5 10:47:45 2026
+SUCCESS: Read -> proxy-message-103: Data via sidecar at Tue May  5 10:47:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-104: Data via sidecar at Tue May  5 10:47:48 2026
+SUCCESS: Read -> proxy-message-104: Data via sidecar at Tue May  5 10:47:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-105: Data via sidecar at Tue May  5 10:47:51 2026
+SUCCESS: Read -> proxy-message-105: Data via sidecar at Tue May  5 10:47:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-106: Data via sidecar at Tue May  5 10:47:54 2026
+SUCCESS: Read -> proxy-message-106: Data via sidecar at Tue May  5 10:47:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-107: Data via sidecar at Tue May  5 10:47:57 2026
+SUCCESS: Read -> proxy-message-107: Data via sidecar at Tue May  5 10:47:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-108: Data via sidecar at Tue May  5 10:48:00 2026
+SUCCESS: Read -> proxy-message-108: Data via sidecar at Tue May  5 10:48:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-109: Data via sidecar at Tue May  5 10:48:03 2026
+SUCCESS: Read -> proxy-message-109: Data via sidecar at Tue May  5 10:48:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-110: Data via sidecar at Tue May  5 10:48:06 2026
+SUCCESS: Read -> proxy-message-110: Data via sidecar at Tue May  5 10:48:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-111: Data via sidecar at Tue May  5 10:48:09 2026
+SUCCESS: Read -> proxy-message-111: Data via sidecar at Tue May  5 10:48:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-112: Data via sidecar at Tue May  5 10:48:12 2026
+SUCCESS: Read -> proxy-message-112: Data via sidecar at Tue May  5 10:48:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-113: Data via sidecar at Tue May  5 10:48:15 2026
+SUCCESS: Read -> proxy-message-113: Data via sidecar at Tue May  5 10:48:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-114: Data via sidecar at Tue May  5 10:48:18 2026
+SUCCESS: Read -> proxy-message-114: Data via sidecar at Tue May  5 10:48:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-115: Data via sidecar at Tue May  5 10:48:21 2026
+SUCCESS: Read -> proxy-message-115: Data via sidecar at Tue May  5 10:48:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-116: Data via sidecar at Tue May  5 10:48:24 2026
+SUCCESS: Read -> proxy-message-116: Data via sidecar at Tue May  5 10:48:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-117: Data via sidecar at Tue May  5 10:48:27 2026
+SUCCESS: Read -> proxy-message-117: Data via sidecar at Tue May  5 10:48:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-118: Data via sidecar at Tue May  5 10:48:30 2026
+SUCCESS: Read -> proxy-message-118: Data via sidecar at Tue May  5 10:48:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-119: Data via sidecar at Tue May  5 10:48:33 2026
+SUCCESS: Read -> proxy-message-119: Data via sidecar at Tue May  5 10:48:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-120: Data via sidecar at Tue May  5 10:48:36 2026
+SUCCESS: Read -> proxy-message-120: Data via sidecar at Tue May  5 10:48:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-121: Data via sidecar at Tue May  5 10:48:39 2026
+SUCCESS: Read -> proxy-message-121: Data via sidecar at Tue May  5 10:48:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-122: Data via sidecar at Tue May  5 10:48:42 2026
+SUCCESS: Read -> proxy-message-122: Data via sidecar at Tue May  5 10:48:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-123: Data via sidecar at Tue May  5 10:48:45 2026
+SUCCESS: Read -> proxy-message-123: Data via sidecar at Tue May  5 10:48:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-124: Data via sidecar at Tue May  5 10:48:48 2026
+SUCCESS: Read -> proxy-message-124: Data via sidecar at Tue May  5 10:48:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-125: Data via sidecar at Tue May  5 10:48:51 2026
+SUCCESS: Read -> proxy-message-125: Data via sidecar at Tue May  5 10:48:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-126: Data via sidecar at Tue May  5 10:48:54 2026
+SUCCESS: Read -> proxy-message-126: Data via sidecar at Tue May  5 10:48:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-127: Data via sidecar at Tue May  5 10:48:57 2026
+SUCCESS: Read -> proxy-message-127: Data via sidecar at Tue May  5 10:48:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-128: Data via sidecar at Tue May  5 10:49:00 2026
+SUCCESS: Read -> proxy-message-128: Data via sidecar at Tue May  5 10:49:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-129: Data via sidecar at Tue May  5 10:49:03 2026
+SUCCESS: Read -> proxy-message-129: Data via sidecar at Tue May  5 10:49:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-130: Data via sidecar at Tue May  5 10:49:06 2026
+SUCCESS: Read -> proxy-message-130: Data via sidecar at Tue May  5 10:49:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-131: Data via sidecar at Tue May  5 10:49:09 2026
+SUCCESS: Read -> proxy-message-131: Data via sidecar at Tue May  5 10:49:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-132: Data via sidecar at Tue May  5 10:49:12 2026
+SUCCESS: Read -> proxy-message-132: Data via sidecar at Tue May  5 10:49:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-133: Data via sidecar at Tue May  5 10:49:15 2026
+SUCCESS: Read -> proxy-message-133: Data via sidecar at Tue May  5 10:49:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-134: Data via sidecar at Tue May  5 10:49:18 2026
+SUCCESS: Read -> proxy-message-134: Data via sidecar at Tue May  5 10:49:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-135: Data via sidecar at Tue May  5 10:49:21 2026
+SUCCESS: Read -> proxy-message-135: Data via sidecar at Tue May  5 10:49:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-136: Data via sidecar at Tue May  5 10:49:24 2026
+SUCCESS: Read -> proxy-message-136: Data via sidecar at Tue May  5 10:49:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-137: Data via sidecar at Tue May  5 10:49:27 2026
+SUCCESS: Read -> proxy-message-137: Data via sidecar at Tue May  5 10:49:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-138: Data via sidecar at Tue May  5 10:49:30 2026
+SUCCESS: Read -> proxy-message-138: Data via sidecar at Tue May  5 10:49:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-139: Data via sidecar at Tue May  5 10:49:33 2026
+SUCCESS: Read -> proxy-message-139: Data via sidecar at Tue May  5 10:49:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-140: Data via sidecar at Tue May  5 10:49:36 2026
+SUCCESS: Read -> proxy-message-140: Data via sidecar at Tue May  5 10:49:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-141: Data via sidecar at Tue May  5 10:49:39 2026
+SUCCESS: Read -> proxy-message-141: Data via sidecar at Tue May  5 10:49:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-142: Data via sidecar at Tue May  5 10:49:42 2026
+SUCCESS: Read -> proxy-message-142: Data via sidecar at Tue May  5 10:49:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-143: Data via sidecar at Tue May  5 10:49:45 2026
+SUCCESS: Read -> proxy-message-143: Data via sidecar at Tue May  5 10:49:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-144: Data via sidecar at Tue May  5 10:49:48 2026
+SUCCESS: Read -> proxy-message-144: Data via sidecar at Tue May  5 10:49:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-145: Data via sidecar at Tue May  5 10:49:51 2026
+SUCCESS: Read -> proxy-message-145: Data via sidecar at Tue May  5 10:49:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-146: Data via sidecar at Tue May  5 10:49:54 2026
+SUCCESS: Read -> proxy-message-146: Data via sidecar at Tue May  5 10:49:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-147: Data via sidecar at Tue May  5 10:49:57 2026
+SUCCESS: Read -> proxy-message-147: Data via sidecar at Tue May  5 10:49:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-148: Data via sidecar at Tue May  5 10:50:00 2026
+SUCCESS: Read -> proxy-message-148: Data via sidecar at Tue May  5 10:50:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-149: Data via sidecar at Tue May  5 10:50:03 2026
+SUCCESS: Read -> proxy-message-149: Data via sidecar at Tue May  5 10:50:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-150: Data via sidecar at Tue May  5 10:50:06 2026
+SUCCESS: Read -> proxy-message-150: Data via sidecar at Tue May  5 10:50:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-151: Data via sidecar at Tue May  5 10:50:09 2026
+SUCCESS: Read -> proxy-message-151: Data via sidecar at Tue May  5 10:50:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-152: Data via sidecar at Tue May  5 10:50:12 2026
+SUCCESS: Read -> proxy-message-152: Data via sidecar at Tue May  5 10:50:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-153: Data via sidecar at Tue May  5 10:50:15 2026
+SUCCESS: Read -> proxy-message-153: Data via sidecar at Tue May  5 10:50:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-154: Data via sidecar at Tue May  5 10:50:18 2026
+SUCCESS: Read -> proxy-message-154: Data via sidecar at Tue May  5 10:50:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-155: Data via sidecar at Tue May  5 10:50:21 2026
+SUCCESS: Read -> proxy-message-155: Data via sidecar at Tue May  5 10:50:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-156: Data via sidecar at Tue May  5 10:50:24 2026
+SUCCESS: Read -> proxy-message-156: Data via sidecar at Tue May  5 10:50:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-157: Data via sidecar at Tue May  5 10:50:27 2026
+SUCCESS: Read -> proxy-message-157: Data via sidecar at Tue May  5 10:50:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-158: Data via sidecar at Tue May  5 10:50:30 2026
+SUCCESS: Read -> proxy-message-158: Data via sidecar at Tue May  5 10:50:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-159: Data via sidecar at Tue May  5 10:50:33 2026
+SUCCESS: Read -> proxy-message-159: Data via sidecar at Tue May  5 10:50:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-160: Data via sidecar at Tue May  5 10:50:36 2026
+SUCCESS: Read -> proxy-message-160: Data via sidecar at Tue May  5 10:50:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-161: Data via sidecar at Tue May  5 10:50:39 2026
+SUCCESS: Read -> proxy-message-161: Data via sidecar at Tue May  5 10:50:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-162: Data via sidecar at Tue May  5 10:50:42 2026
+SUCCESS: Read -> proxy-message-162: Data via sidecar at Tue May  5 10:50:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-163: Data via sidecar at Tue May  5 10:50:45 2026
+SUCCESS: Read -> proxy-message-163: Data via sidecar at Tue May  5 10:50:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-164: Data via sidecar at Tue May  5 10:50:48 2026
+SUCCESS: Read -> proxy-message-164: Data via sidecar at Tue May  5 10:50:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-165: Data via sidecar at Tue May  5 10:50:51 2026
+SUCCESS: Read -> proxy-message-165: Data via sidecar at Tue May  5 10:50:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-166: Data via sidecar at Tue May  5 10:50:54 2026
+SUCCESS: Read -> proxy-message-166: Data via sidecar at Tue May  5 10:50:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-167: Data via sidecar at Tue May  5 10:50:57 2026
+SUCCESS: Read -> proxy-message-167: Data via sidecar at Tue May  5 10:50:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-168: Data via sidecar at Tue May  5 10:51:00 2026
+SUCCESS: Read -> proxy-message-168: Data via sidecar at Tue May  5 10:51:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-169: Data via sidecar at Tue May  5 10:51:03 2026
+SUCCESS: Read -> proxy-message-169: Data via sidecar at Tue May  5 10:51:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-170: Data via sidecar at Tue May  5 10:51:06 2026
+SUCCESS: Read -> proxy-message-170: Data via sidecar at Tue May  5 10:51:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-171: Data via sidecar at Tue May  5 10:51:09 2026
+SUCCESS: Read -> proxy-message-171: Data via sidecar at Tue May  5 10:51:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-172: Data via sidecar at Tue May  5 10:51:12 2026
+SUCCESS: Read -> proxy-message-172: Data via sidecar at Tue May  5 10:51:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-173: Data via sidecar at Tue May  5 10:51:15 2026
+SUCCESS: Read -> proxy-message-173: Data via sidecar at Tue May  5 10:51:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-174: Data via sidecar at Tue May  5 10:51:18 2026
+SUCCESS: Read -> proxy-message-174: Data via sidecar at Tue May  5 10:51:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-175: Data via sidecar at Tue May  5 10:51:21 2026
+SUCCESS: Read -> proxy-message-175: Data via sidecar at Tue May  5 10:51:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-176: Data via sidecar at Tue May  5 10:51:24 2026
+SUCCESS: Read -> proxy-message-176: Data via sidecar at Tue May  5 10:51:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-177: Data via sidecar at Tue May  5 10:51:27 2026
+SUCCESS: Read -> proxy-message-177: Data via sidecar at Tue May  5 10:51:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-178: Data via sidecar at Tue May  5 10:51:30 2026
+SUCCESS: Read -> proxy-message-178: Data via sidecar at Tue May  5 10:51:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-179: Data via sidecar at Tue May  5 10:51:33 2026
+SUCCESS: Read -> proxy-message-179: Data via sidecar at Tue May  5 10:51:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-180: Data via sidecar at Tue May  5 10:51:36 2026
+SUCCESS: Read -> proxy-message-180: Data via sidecar at Tue May  5 10:51:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-181: Data via sidecar at Tue May  5 10:51:39 2026
+SUCCESS: Read -> proxy-message-181: Data via sidecar at Tue May  5 10:51:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-182: Data via sidecar at Tue May  5 10:51:42 2026
+SUCCESS: Read -> proxy-message-182: Data via sidecar at Tue May  5 10:51:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-183: Data via sidecar at Tue May  5 10:51:45 2026
+SUCCESS: Read -> proxy-message-183: Data via sidecar at Tue May  5 10:51:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-184: Data via sidecar at Tue May  5 10:51:48 2026
+SUCCESS: Read -> proxy-message-184: Data via sidecar at Tue May  5 10:51:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-185: Data via sidecar at Tue May  5 10:51:51 2026
+SUCCESS: Read -> proxy-message-185: Data via sidecar at Tue May  5 10:51:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-186: Data via sidecar at Tue May  5 10:51:54 2026
+SUCCESS: Read -> proxy-message-186: Data via sidecar at Tue May  5 10:51:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-187: Data via sidecar at Tue May  5 10:51:57 2026
+SUCCESS: Read -> proxy-message-187: Data via sidecar at Tue May  5 10:51:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-188: Data via sidecar at Tue May  5 10:52:00 2026
+SUCCESS: Read -> proxy-message-188: Data via sidecar at Tue May  5 10:52:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-189: Data via sidecar at Tue May  5 10:52:03 2026
+SUCCESS: Read -> proxy-message-189: Data via sidecar at Tue May  5 10:52:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-190: Data via sidecar at Tue May  5 10:52:06 2026
+SUCCESS: Read -> proxy-message-190: Data via sidecar at Tue May  5 10:52:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-191: Data via sidecar at Tue May  5 10:52:09 2026
+SUCCESS: Read -> proxy-message-191: Data via sidecar at Tue May  5 10:52:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-192: Data via sidecar at Tue May  5 10:52:12 2026
+SUCCESS: Read -> proxy-message-192: Data via sidecar at Tue May  5 10:52:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-193: Data via sidecar at Tue May  5 10:52:15 2026
+SUCCESS: Read -> proxy-message-193: Data via sidecar at Tue May  5 10:52:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-194: Data via sidecar at Tue May  5 10:52:18 2026
+SUCCESS: Read -> proxy-message-194: Data via sidecar at Tue May  5 10:52:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-195: Data via sidecar at Tue May  5 10:52:21 2026
+SUCCESS: Read -> proxy-message-195: Data via sidecar at Tue May  5 10:52:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-196: Data via sidecar at Tue May  5 10:52:24 2026
+SUCCESS: Read -> proxy-message-196: Data via sidecar at Tue May  5 10:52:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-197: Data via sidecar at Tue May  5 10:52:27 2026
+SUCCESS: Read -> proxy-message-197: Data via sidecar at Tue May  5 10:52:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-198: Data via sidecar at Tue May  5 10:52:30 2026
+SUCCESS: Read -> proxy-message-198: Data via sidecar at Tue May  5 10:52:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-199: Data via sidecar at Tue May  5 10:52:33 2026
+SUCCESS: Read -> proxy-message-199: Data via sidecar at Tue May  5 10:52:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-200: Data via sidecar at Tue May  5 10:52:36 2026
+SUCCESS: Read -> proxy-message-200: Data via sidecar at Tue May  5 10:52:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-201: Data via sidecar at Tue May  5 10:52:39 2026
+SUCCESS: Read -> proxy-message-201: Data via sidecar at Tue May  5 10:52:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-202: Data via sidecar at Tue May  5 10:52:42 2026
+SUCCESS: Read -> proxy-message-202: Data via sidecar at Tue May  5 10:52:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-203: Data via sidecar at Tue May  5 10:52:45 2026
+SUCCESS: Read -> proxy-message-203: Data via sidecar at Tue May  5 10:52:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-204: Data via sidecar at Tue May  5 10:52:48 2026
+SUCCESS: Read -> proxy-message-204: Data via sidecar at Tue May  5 10:52:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-205: Data via sidecar at Tue May  5 10:52:51 2026
+SUCCESS: Read -> proxy-message-205: Data via sidecar at Tue May  5 10:52:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-206: Data via sidecar at Tue May  5 10:52:54 2026
+SUCCESS: Read -> proxy-message-206: Data via sidecar at Tue May  5 10:52:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-207: Data via sidecar at Tue May  5 10:52:57 2026
+SUCCESS: Read -> proxy-message-207: Data via sidecar at Tue May  5 10:52:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-208: Data via sidecar at Tue May  5 10:53:00 2026
+SUCCESS: Read -> proxy-message-208: Data via sidecar at Tue May  5 10:53:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-209: Data via sidecar at Tue May  5 10:53:03 2026
+SUCCESS: Read -> proxy-message-209: Data via sidecar at Tue May  5 10:53:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-210: Data via sidecar at Tue May  5 10:53:06 2026
+SUCCESS: Read -> proxy-message-210: Data via sidecar at Tue May  5 10:53:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-211: Data via sidecar at Tue May  5 10:53:09 2026
+SUCCESS: Read -> proxy-message-211: Data via sidecar at Tue May  5 10:53:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-212: Data via sidecar at Tue May  5 10:53:12 2026
+SUCCESS: Read -> proxy-message-212: Data via sidecar at Tue May  5 10:53:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-213: Data via sidecar at Tue May  5 10:53:15 2026
+SUCCESS: Read -> proxy-message-213: Data via sidecar at Tue May  5 10:53:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-214: Data via sidecar at Tue May  5 10:53:18 2026
+SUCCESS: Read -> proxy-message-214: Data via sidecar at Tue May  5 10:53:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-215: Data via sidecar at Tue May  5 10:53:21 2026
+SUCCESS: Read -> proxy-message-215: Data via sidecar at Tue May  5 10:53:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-216: Data via sidecar at Tue May  5 10:53:24 2026
+SUCCESS: Read -> proxy-message-216: Data via sidecar at Tue May  5 10:53:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-217: Data via sidecar at Tue May  5 10:53:27 2026
+SUCCESS: Read -> proxy-message-217: Data via sidecar at Tue May  5 10:53:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-218: Data via sidecar at Tue May  5 10:53:30 2026
+SUCCESS: Read -> proxy-message-218: Data via sidecar at Tue May  5 10:53:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-219: Data via sidecar at Tue May  5 10:53:33 2026
+SUCCESS: Read -> proxy-message-219: Data via sidecar at Tue May  5 10:53:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-220: Data via sidecar at Tue May  5 10:53:36 2026
+SUCCESS: Read -> proxy-message-220: Data via sidecar at Tue May  5 10:53:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-221: Data via sidecar at Tue May  5 10:53:39 2026
+SUCCESS: Read -> proxy-message-221: Data via sidecar at Tue May  5 10:53:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-222: Data via sidecar at Tue May  5 10:53:42 2026
+SUCCESS: Read -> proxy-message-222: Data via sidecar at Tue May  5 10:53:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-223: Data via sidecar at Tue May  5 10:53:45 2026
+SUCCESS: Read -> proxy-message-223: Data via sidecar at Tue May  5 10:53:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-224: Data via sidecar at Tue May  5 10:53:48 2026
+SUCCESS: Read -> proxy-message-224: Data via sidecar at Tue May  5 10:53:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-225: Data via sidecar at Tue May  5 10:53:51 2026
+SUCCESS: Read -> proxy-message-225: Data via sidecar at Tue May  5 10:53:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-226: Data via sidecar at Tue May  5 10:53:54 2026
+SUCCESS: Read -> proxy-message-226: Data via sidecar at Tue May  5 10:53:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-227: Data via sidecar at Tue May  5 10:53:57 2026
+SUCCESS: Read -> proxy-message-227: Data via sidecar at Tue May  5 10:53:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-228: Data via sidecar at Tue May  5 10:54:00 2026
+SUCCESS: Read -> proxy-message-228: Data via sidecar at Tue May  5 10:54:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-229: Data via sidecar at Tue May  5 10:54:03 2026
+SUCCESS: Read -> proxy-message-229: Data via sidecar at Tue May  5 10:54:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-230: Data via sidecar at Tue May  5 10:54:06 2026
+SUCCESS: Read -> proxy-message-230: Data via sidecar at Tue May  5 10:54:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-231: Data via sidecar at Tue May  5 10:54:09 2026
+SUCCESS: Read -> proxy-message-231: Data via sidecar at Tue May  5 10:54:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-232: Data via sidecar at Tue May  5 10:54:12 2026
+SUCCESS: Read -> proxy-message-232: Data via sidecar at Tue May  5 10:54:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-233: Data via sidecar at Tue May  5 10:54:15 2026
+SUCCESS: Read -> proxy-message-233: Data via sidecar at Tue May  5 10:54:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-234: Data via sidecar at Tue May  5 10:54:18 2026
+SUCCESS: Read -> proxy-message-234: Data via sidecar at Tue May  5 10:54:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-235: Data via sidecar at Tue May  5 10:54:21 2026
+SUCCESS: Read -> proxy-message-235: Data via sidecar at Tue May  5 10:54:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-236: Data via sidecar at Tue May  5 10:54:24 2026
+SUCCESS: Read -> proxy-message-236: Data via sidecar at Tue May  5 10:54:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-237: Data via sidecar at Tue May  5 10:54:27 2026
+SUCCESS: Read -> proxy-message-237: Data via sidecar at Tue May  5 10:54:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-238: Data via sidecar at Tue May  5 10:54:30 2026
+SUCCESS: Read -> proxy-message-238: Data via sidecar at Tue May  5 10:54:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-239: Data via sidecar at Tue May  5 10:54:33 2026
+SUCCESS: Read -> proxy-message-239: Data via sidecar at Tue May  5 10:54:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-240: Data via sidecar at Tue May  5 10:54:36 2026
+SUCCESS: Read -> proxy-message-240: Data via sidecar at Tue May  5 10:54:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-241: Data via sidecar at Tue May  5 10:54:39 2026
+SUCCESS: Read -> proxy-message-241: Data via sidecar at Tue May  5 10:54:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-242: Data via sidecar at Tue May  5 10:54:42 2026
+SUCCESS: Read -> proxy-message-242: Data via sidecar at Tue May  5 10:54:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-243: Data via sidecar at Tue May  5 10:54:45 2026
+SUCCESS: Read -> proxy-message-243: Data via sidecar at Tue May  5 10:54:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-244: Data via sidecar at Tue May  5 10:54:48 2026
+SUCCESS: Read -> proxy-message-244: Data via sidecar at Tue May  5 10:54:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-245: Data via sidecar at Tue May  5 10:54:51 2026
+SUCCESS: Read -> proxy-message-245: Data via sidecar at Tue May  5 10:54:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-246: Data via sidecar at Tue May  5 10:54:54 2026
+SUCCESS: Read -> proxy-message-246: Data via sidecar at Tue May  5 10:54:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-247: Data via sidecar at Tue May  5 10:54:57 2026
+SUCCESS: Read -> proxy-message-247: Data via sidecar at Tue May  5 10:54:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-248: Data via sidecar at Tue May  5 10:55:00 2026
+SUCCESS: Read -> proxy-message-248: Data via sidecar at Tue May  5 10:55:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-249: Data via sidecar at Tue May  5 10:55:03 2026
+SUCCESS: Read -> proxy-message-249: Data via sidecar at Tue May  5 10:55:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-250: Data via sidecar at Tue May  5 10:55:06 2026
+SUCCESS: Read -> proxy-message-250: Data via sidecar at Tue May  5 10:55:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-251: Data via sidecar at Tue May  5 10:55:09 2026
+SUCCESS: Read -> proxy-message-251: Data via sidecar at Tue May  5 10:55:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-252: Data via sidecar at Tue May  5 10:55:12 2026
+SUCCESS: Read -> proxy-message-252: Data via sidecar at Tue May  5 10:55:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-253: Data via sidecar at Tue May  5 10:55:15 2026
+SUCCESS: Read -> proxy-message-253: Data via sidecar at Tue May  5 10:55:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-254: Data via sidecar at Tue May  5 10:55:18 2026
+SUCCESS: Read -> proxy-message-254: Data via sidecar at Tue May  5 10:55:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-255: Data via sidecar at Tue May  5 10:55:21 2026
+SUCCESS: Read -> proxy-message-255: Data via sidecar at Tue May  5 10:55:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-256: Data via sidecar at Tue May  5 10:55:24 2026
+SUCCESS: Read -> proxy-message-256: Data via sidecar at Tue May  5 10:55:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-257: Data via sidecar at Tue May  5 10:55:27 2026
+SUCCESS: Read -> proxy-message-257: Data via sidecar at Tue May  5 10:55:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-258: Data via sidecar at Tue May  5 10:55:30 2026
+SUCCESS: Read -> proxy-message-258: Data via sidecar at Tue May  5 10:55:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-259: Data via sidecar at Tue May  5 10:55:33 2026
+SUCCESS: Read -> proxy-message-259: Data via sidecar at Tue May  5 10:55:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-260: Data via sidecar at Tue May  5 10:55:36 2026
+SUCCESS: Read -> proxy-message-260: Data via sidecar at Tue May  5 10:55:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-261: Data via sidecar at Tue May  5 10:55:39 2026
+SUCCESS: Read -> proxy-message-261: Data via sidecar at Tue May  5 10:55:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-262: Data via sidecar at Tue May  5 10:55:42 2026
+SUCCESS: Read -> proxy-message-262: Data via sidecar at Tue May  5 10:55:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-263: Data via sidecar at Tue May  5 10:55:45 2026
+SUCCESS: Read -> proxy-message-263: Data via sidecar at Tue May  5 10:55:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-264: Data via sidecar at Tue May  5 10:55:48 2026
+SUCCESS: Read -> proxy-message-264: Data via sidecar at Tue May  5 10:55:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-265: Data via sidecar at Tue May  5 10:55:51 2026
+SUCCESS: Read -> proxy-message-265: Data via sidecar at Tue May  5 10:55:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-266: Data via sidecar at Tue May  5 10:55:54 2026
+SUCCESS: Read -> proxy-message-266: Data via sidecar at Tue May  5 10:55:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-267: Data via sidecar at Tue May  5 10:55:57 2026
+SUCCESS: Read -> proxy-message-267: Data via sidecar at Tue May  5 10:55:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-268: Data via sidecar at Tue May  5 10:56:00 2026
+SUCCESS: Read -> proxy-message-268: Data via sidecar at Tue May  5 10:56:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-269: Data via sidecar at Tue May  5 10:56:03 2026
+SUCCESS: Read -> proxy-message-269: Data via sidecar at Tue May  5 10:56:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-270: Data via sidecar at Tue May  5 10:56:06 2026
+SUCCESS: Read -> proxy-message-270: Data via sidecar at Tue May  5 10:56:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-271: Data via sidecar at Tue May  5 10:56:09 2026
+SUCCESS: Read -> proxy-message-271: Data via sidecar at Tue May  5 10:56:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-272: Data via sidecar at Tue May  5 10:56:12 2026
+SUCCESS: Read -> proxy-message-272: Data via sidecar at Tue May  5 10:56:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-273: Data via sidecar at Tue May  5 10:56:15 2026
+SUCCESS: Read -> proxy-message-273: Data via sidecar at Tue May  5 10:56:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-274: Data via sidecar at Tue May  5 10:56:18 2026
+SUCCESS: Read -> proxy-message-274: Data via sidecar at Tue May  5 10:56:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-275: Data via sidecar at Tue May  5 10:56:21 2026
+SUCCESS: Read -> proxy-message-275: Data via sidecar at Tue May  5 10:56:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-276: Data via sidecar at Tue May  5 10:56:24 2026
+SUCCESS: Read -> proxy-message-276: Data via sidecar at Tue May  5 10:56:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-277: Data via sidecar at Tue May  5 10:56:27 2026
+SUCCESS: Read -> proxy-message-277: Data via sidecar at Tue May  5 10:56:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-278: Data via sidecar at Tue May  5 10:56:30 2026
+SUCCESS: Read -> proxy-message-278: Data via sidecar at Tue May  5 10:56:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-279: Data via sidecar at Tue May  5 10:56:33 2026
+SUCCESS: Read -> proxy-message-279: Data via sidecar at Tue May  5 10:56:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-280: Data via sidecar at Tue May  5 10:56:36 2026
+SUCCESS: Read -> proxy-message-280: Data via sidecar at Tue May  5 10:56:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-281: Data via sidecar at Tue May  5 10:56:39 2026
+SUCCESS: Read -> proxy-message-281: Data via sidecar at Tue May  5 10:56:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-282: Data via sidecar at Tue May  5 10:56:42 2026
+SUCCESS: Read -> proxy-message-282: Data via sidecar at Tue May  5 10:56:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-283: Data via sidecar at Tue May  5 10:56:45 2026
+SUCCESS: Read -> proxy-message-283: Data via sidecar at Tue May  5 10:56:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-284: Data via sidecar at Tue May  5 10:56:48 2026
+SUCCESS: Read -> proxy-message-284: Data via sidecar at Tue May  5 10:56:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-285: Data via sidecar at Tue May  5 10:56:51 2026
+SUCCESS: Read -> proxy-message-285: Data via sidecar at Tue May  5 10:56:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-286: Data via sidecar at Tue May  5 10:56:54 2026
+SUCCESS: Read -> proxy-message-286: Data via sidecar at Tue May  5 10:56:54 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-287: Data via sidecar at Tue May  5 10:56:57 2026
+SUCCESS: Read -> proxy-message-287: Data via sidecar at Tue May  5 10:56:57 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-288: Data via sidecar at Tue May  5 10:57:00 2026
+SUCCESS: Read -> proxy-message-288: Data via sidecar at Tue May  5 10:57:00 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-289: Data via sidecar at Tue May  5 10:57:03 2026
+SUCCESS: Read -> proxy-message-289: Data via sidecar at Tue May  5 10:57:03 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-290: Data via sidecar at Tue May  5 10:57:06 2026
+SUCCESS: Read -> proxy-message-290: Data via sidecar at Tue May  5 10:57:06 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-291: Data via sidecar at Tue May  5 10:57:09 2026
+SUCCESS: Read -> proxy-message-291: Data via sidecar at Tue May  5 10:57:09 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-292: Data via sidecar at Tue May  5 10:57:12 2026
+SUCCESS: Read -> proxy-message-292: Data via sidecar at Tue May  5 10:57:12 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-293: Data via sidecar at Tue May  5 10:57:15 2026
+SUCCESS: Read -> proxy-message-293: Data via sidecar at Tue May  5 10:57:15 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-294: Data via sidecar at Tue May  5 10:57:18 2026
+SUCCESS: Read -> proxy-message-294: Data via sidecar at Tue May  5 10:57:18 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-295: Data via sidecar at Tue May  5 10:57:21 2026
+SUCCESS: Read -> proxy-message-295: Data via sidecar at Tue May  5 10:57:21 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-296: Data via sidecar at Tue May  5 10:57:24 2026
+SUCCESS: Read -> proxy-message-296: Data via sidecar at Tue May  5 10:57:24 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-297: Data via sidecar at Tue May  5 10:57:27 2026
+SUCCESS: Read -> proxy-message-297: Data via sidecar at Tue May  5 10:57:27 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-298: Data via sidecar at Tue May  5 10:57:30 2026
+SUCCESS: Read -> proxy-message-298: Data via sidecar at Tue May  5 10:57:30 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-299: Data via sidecar at Tue May  5 10:57:33 2026
+SUCCESS: Read -> proxy-message-299: Data via sidecar at Tue May  5 10:57:33 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-300: Data via sidecar at Tue May  5 10:57:36 2026
+SUCCESS: Read -> proxy-message-300: Data via sidecar at Tue May  5 10:57:36 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-301: Data via sidecar at Tue May  5 10:57:39 2026
+SUCCESS: Read -> proxy-message-301: Data via sidecar at Tue May  5 10:57:39 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-302: Data via sidecar at Tue May  5 10:57:42 2026
+SUCCESS: Read -> proxy-message-302: Data via sidecar at Tue May  5 10:57:42 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-303: Data via sidecar at Tue May  5 10:57:45 2026
+SUCCESS: Read -> proxy-message-303: Data via sidecar at Tue May  5 10:57:45 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-304: Data via sidecar at Tue May  5 10:57:48 2026
+SUCCESS: Read -> proxy-message-304: Data via sidecar at Tue May  5 10:57:48 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-305: Data via sidecar at Tue May  5 10:57:51 2026
+SUCCESS: Read -> proxy-message-305: Data via sidecar at Tue May  5 10:57:51 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-306: Data via sidecar at Tue May  5 10:57:55 2026
+SUCCESS: Read -> proxy-message-306: Data via sidecar at Tue May  5 10:57:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-307: Data via sidecar at Tue May  5 10:57:58 2026
+SUCCESS: Read -> proxy-message-307: Data via sidecar at Tue May  5 10:57:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-308: Data via sidecar at Tue May  5 10:58:01 2026
+SUCCESS: Read -> proxy-message-308: Data via sidecar at Tue May  5 10:58:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-309: Data via sidecar at Tue May  5 10:58:04 2026
+SUCCESS: Read -> proxy-message-309: Data via sidecar at Tue May  5 10:58:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-310: Data via sidecar at Tue May  5 10:58:07 2026
+SUCCESS: Read -> proxy-message-310: Data via sidecar at Tue May  5 10:58:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-311: Data via sidecar at Tue May  5 10:58:10 2026
+SUCCESS: Read -> proxy-message-311: Data via sidecar at Tue May  5 10:58:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-312: Data via sidecar at Tue May  5 10:58:13 2026
+SUCCESS: Read -> proxy-message-312: Data via sidecar at Tue May  5 10:58:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-313: Data via sidecar at Tue May  5 10:58:16 2026
+SUCCESS: Read -> proxy-message-313: Data via sidecar at Tue May  5 10:58:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-314: Data via sidecar at Tue May  5 10:58:19 2026
+SUCCESS: Read -> proxy-message-314: Data via sidecar at Tue May  5 10:58:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-315: Data via sidecar at Tue May  5 10:58:22 2026
+SUCCESS: Read -> proxy-message-315: Data via sidecar at Tue May  5 10:58:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-316: Data via sidecar at Tue May  5 10:58:25 2026
+SUCCESS: Read -> proxy-message-316: Data via sidecar at Tue May  5 10:58:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-317: Data via sidecar at Tue May  5 10:58:28 2026
+SUCCESS: Read -> proxy-message-317: Data via sidecar at Tue May  5 10:58:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-318: Data via sidecar at Tue May  5 10:58:31 2026
+SUCCESS: Read -> proxy-message-318: Data via sidecar at Tue May  5 10:58:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-319: Data via sidecar at Tue May  5 10:58:34 2026
+SUCCESS: Read -> proxy-message-319: Data via sidecar at Tue May  5 10:58:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-320: Data via sidecar at Tue May  5 10:58:37 2026
+SUCCESS: Read -> proxy-message-320: Data via sidecar at Tue May  5 10:58:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-321: Data via sidecar at Tue May  5 10:58:40 2026
+SUCCESS: Read -> proxy-message-321: Data via sidecar at Tue May  5 10:58:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-322: Data via sidecar at Tue May  5 10:58:43 2026
+SUCCESS: Read -> proxy-message-322: Data via sidecar at Tue May  5 10:58:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-323: Data via sidecar at Tue May  5 10:58:46 2026
+SUCCESS: Read -> proxy-message-323: Data via sidecar at Tue May  5 10:58:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-324: Data via sidecar at Tue May  5 10:58:49 2026
+SUCCESS: Read -> proxy-message-324: Data via sidecar at Tue May  5 10:58:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-325: Data via sidecar at Tue May  5 10:58:52 2026
+SUCCESS: Read -> proxy-message-325: Data via sidecar at Tue May  5 10:58:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-326: Data via sidecar at Tue May  5 10:58:55 2026
+SUCCESS: Read -> proxy-message-326: Data via sidecar at Tue May  5 10:58:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-327: Data via sidecar at Tue May  5 10:58:58 2026
+SUCCESS: Read -> proxy-message-327: Data via sidecar at Tue May  5 10:58:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-328: Data via sidecar at Tue May  5 10:59:01 2026
+SUCCESS: Read -> proxy-message-328: Data via sidecar at Tue May  5 10:59:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-329: Data via sidecar at Tue May  5 10:59:04 2026
+SUCCESS: Read -> proxy-message-329: Data via sidecar at Tue May  5 10:59:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-330: Data via sidecar at Tue May  5 10:59:07 2026
+SUCCESS: Read -> proxy-message-330: Data via sidecar at Tue May  5 10:59:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-331: Data via sidecar at Tue May  5 10:59:10 2026
+SUCCESS: Read -> proxy-message-331: Data via sidecar at Tue May  5 10:59:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-332: Data via sidecar at Tue May  5 10:59:13 2026
+SUCCESS: Read -> proxy-message-332: Data via sidecar at Tue May  5 10:59:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-333: Data via sidecar at Tue May  5 10:59:16 2026
+SUCCESS: Read -> proxy-message-333: Data via sidecar at Tue May  5 10:59:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-334: Data via sidecar at Tue May  5 10:59:19 2026
+SUCCESS: Read -> proxy-message-334: Data via sidecar at Tue May  5 10:59:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-335: Data via sidecar at Tue May  5 10:59:22 2026
+SUCCESS: Read -> proxy-message-335: Data via sidecar at Tue May  5 10:59:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-336: Data via sidecar at Tue May  5 10:59:25 2026
+SUCCESS: Read -> proxy-message-336: Data via sidecar at Tue May  5 10:59:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-337: Data via sidecar at Tue May  5 10:59:28 2026
+SUCCESS: Read -> proxy-message-337: Data via sidecar at Tue May  5 10:59:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-338: Data via sidecar at Tue May  5 10:59:31 2026
+SUCCESS: Read -> proxy-message-338: Data via sidecar at Tue May  5 10:59:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-339: Data via sidecar at Tue May  5 10:59:34 2026
+SUCCESS: Read -> proxy-message-339: Data via sidecar at Tue May  5 10:59:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-340: Data via sidecar at Tue May  5 10:59:37 2026
+SUCCESS: Read -> proxy-message-340: Data via sidecar at Tue May  5 10:59:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-341: Data via sidecar at Tue May  5 10:59:40 2026
+SUCCESS: Read -> proxy-message-341: Data via sidecar at Tue May  5 10:59:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-342: Data via sidecar at Tue May  5 10:59:43 2026
+SUCCESS: Read -> proxy-message-342: Data via sidecar at Tue May  5 10:59:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-343: Data via sidecar at Tue May  5 10:59:46 2026
+SUCCESS: Read -> proxy-message-343: Data via sidecar at Tue May  5 10:59:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-344: Data via sidecar at Tue May  5 10:59:49 2026
+SUCCESS: Read -> proxy-message-344: Data via sidecar at Tue May  5 10:59:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-345: Data via sidecar at Tue May  5 10:59:52 2026
+SUCCESS: Read -> proxy-message-345: Data via sidecar at Tue May  5 10:59:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-346: Data via sidecar at Tue May  5 10:59:55 2026
+SUCCESS: Read -> proxy-message-346: Data via sidecar at Tue May  5 10:59:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-347: Data via sidecar at Tue May  5 10:59:58 2026
+SUCCESS: Read -> proxy-message-347: Data via sidecar at Tue May  5 10:59:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-348: Data via sidecar at Tue May  5 11:00:01 2026
+SUCCESS: Read -> proxy-message-348: Data via sidecar at Tue May  5 11:00:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-349: Data via sidecar at Tue May  5 11:00:04 2026
+SUCCESS: Read -> proxy-message-349: Data via sidecar at Tue May  5 11:00:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-350: Data via sidecar at Tue May  5 11:00:07 2026
+SUCCESS: Read -> proxy-message-350: Data via sidecar at Tue May  5 11:00:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-351: Data via sidecar at Tue May  5 11:00:10 2026
+SUCCESS: Read -> proxy-message-351: Data via sidecar at Tue May  5 11:00:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-352: Data via sidecar at Tue May  5 11:00:13 2026
+SUCCESS: Read -> proxy-message-352: Data via sidecar at Tue May  5 11:00:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-353: Data via sidecar at Tue May  5 11:00:16 2026
+SUCCESS: Read -> proxy-message-353: Data via sidecar at Tue May  5 11:00:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-354: Data via sidecar at Tue May  5 11:00:19 2026
+SUCCESS: Read -> proxy-message-354: Data via sidecar at Tue May  5 11:00:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-355: Data via sidecar at Tue May  5 11:00:22 2026
+SUCCESS: Read -> proxy-message-355: Data via sidecar at Tue May  5 11:00:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-356: Data via sidecar at Tue May  5 11:00:25 2026
+SUCCESS: Read -> proxy-message-356: Data via sidecar at Tue May  5 11:00:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-357: Data via sidecar at Tue May  5 11:00:28 2026
+SUCCESS: Read -> proxy-message-357: Data via sidecar at Tue May  5 11:00:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-358: Data via sidecar at Tue May  5 11:00:31 2026
+SUCCESS: Read -> proxy-message-358: Data via sidecar at Tue May  5 11:00:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-359: Data via sidecar at Tue May  5 11:00:34 2026
+SUCCESS: Read -> proxy-message-359: Data via sidecar at Tue May  5 11:00:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-360: Data via sidecar at Tue May  5 11:00:37 2026
+SUCCESS: Read -> proxy-message-360: Data via sidecar at Tue May  5 11:00:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-361: Data via sidecar at Tue May  5 11:00:40 2026
+SUCCESS: Read -> proxy-message-361: Data via sidecar at Tue May  5 11:00:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-362: Data via sidecar at Tue May  5 11:00:43 2026
+SUCCESS: Read -> proxy-message-362: Data via sidecar at Tue May  5 11:00:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-363: Data via sidecar at Tue May  5 11:00:46 2026
+SUCCESS: Read -> proxy-message-363: Data via sidecar at Tue May  5 11:00:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-364: Data via sidecar at Tue May  5 11:00:49 2026
+SUCCESS: Read -> proxy-message-364: Data via sidecar at Tue May  5 11:00:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-365: Data via sidecar at Tue May  5 11:00:52 2026
+SUCCESS: Read -> proxy-message-365: Data via sidecar at Tue May  5 11:00:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-366: Data via sidecar at Tue May  5 11:00:55 2026
+SUCCESS: Read -> proxy-message-366: Data via sidecar at Tue May  5 11:00:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-367: Data via sidecar at Tue May  5 11:00:58 2026
+SUCCESS: Read -> proxy-message-367: Data via sidecar at Tue May  5 11:00:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-368: Data via sidecar at Tue May  5 11:01:01 2026
+SUCCESS: Read -> proxy-message-368: Data via sidecar at Tue May  5 11:01:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-369: Data via sidecar at Tue May  5 11:01:04 2026
+SUCCESS: Read -> proxy-message-369: Data via sidecar at Tue May  5 11:01:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-370: Data via sidecar at Tue May  5 11:01:07 2026
+SUCCESS: Read -> proxy-message-370: Data via sidecar at Tue May  5 11:01:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-371: Data via sidecar at Tue May  5 11:01:10 2026
+SUCCESS: Read -> proxy-message-371: Data via sidecar at Tue May  5 11:01:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-372: Data via sidecar at Tue May  5 11:01:13 2026
+SUCCESS: Read -> proxy-message-372: Data via sidecar at Tue May  5 11:01:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-373: Data via sidecar at Tue May  5 11:01:16 2026
+SUCCESS: Read -> proxy-message-373: Data via sidecar at Tue May  5 11:01:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-374: Data via sidecar at Tue May  5 11:01:19 2026
+SUCCESS: Read -> proxy-message-374: Data via sidecar at Tue May  5 11:01:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-375: Data via sidecar at Tue May  5 11:01:22 2026
+SUCCESS: Read -> proxy-message-375: Data via sidecar at Tue May  5 11:01:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-376: Data via sidecar at Tue May  5 11:01:25 2026
+SUCCESS: Read -> proxy-message-376: Data via sidecar at Tue May  5 11:01:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-377: Data via sidecar at Tue May  5 11:01:28 2026
+SUCCESS: Read -> proxy-message-377: Data via sidecar at Tue May  5 11:01:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-378: Data via sidecar at Tue May  5 11:01:31 2026
+SUCCESS: Read -> proxy-message-378: Data via sidecar at Tue May  5 11:01:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-379: Data via sidecar at Tue May  5 11:01:34 2026
+SUCCESS: Read -> proxy-message-379: Data via sidecar at Tue May  5 11:01:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-380: Data via sidecar at Tue May  5 11:01:37 2026
+SUCCESS: Read -> proxy-message-380: Data via sidecar at Tue May  5 11:01:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-381: Data via sidecar at Tue May  5 11:01:40 2026
+SUCCESS: Read -> proxy-message-381: Data via sidecar at Tue May  5 11:01:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-382: Data via sidecar at Tue May  5 11:01:43 2026
+SUCCESS: Read -> proxy-message-382: Data via sidecar at Tue May  5 11:01:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-383: Data via sidecar at Tue May  5 11:01:46 2026
+SUCCESS: Read -> proxy-message-383: Data via sidecar at Tue May  5 11:01:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-384: Data via sidecar at Tue May  5 11:01:49 2026
+SUCCESS: Read -> proxy-message-384: Data via sidecar at Tue May  5 11:01:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-385: Data via sidecar at Tue May  5 11:01:52 2026
+SUCCESS: Read -> proxy-message-385: Data via sidecar at Tue May  5 11:01:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-386: Data via sidecar at Tue May  5 11:01:55 2026
+SUCCESS: Read -> proxy-message-386: Data via sidecar at Tue May  5 11:01:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-387: Data via sidecar at Tue May  5 11:01:58 2026
+SUCCESS: Read -> proxy-message-387: Data via sidecar at Tue May  5 11:01:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-388: Data via sidecar at Tue May  5 11:02:01 2026
+SUCCESS: Read -> proxy-message-388: Data via sidecar at Tue May  5 11:02:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-389: Data via sidecar at Tue May  5 11:02:04 2026
+SUCCESS: Read -> proxy-message-389: Data via sidecar at Tue May  5 11:02:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-390: Data via sidecar at Tue May  5 11:02:07 2026
+SUCCESS: Read -> proxy-message-390: Data via sidecar at Tue May  5 11:02:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-391: Data via sidecar at Tue May  5 11:02:10 2026
+SUCCESS: Read -> proxy-message-391: Data via sidecar at Tue May  5 11:02:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-392: Data via sidecar at Tue May  5 11:02:13 2026
+SUCCESS: Read -> proxy-message-392: Data via sidecar at Tue May  5 11:02:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-393: Data via sidecar at Tue May  5 11:02:16 2026
+SUCCESS: Read -> proxy-message-393: Data via sidecar at Tue May  5 11:02:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-394: Data via sidecar at Tue May  5 11:02:19 2026
+SUCCESS: Read -> proxy-message-394: Data via sidecar at Tue May  5 11:02:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-395: Data via sidecar at Tue May  5 11:02:22 2026
+SUCCESS: Read -> proxy-message-395: Data via sidecar at Tue May  5 11:02:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-396: Data via sidecar at Tue May  5 11:02:25 2026
+SUCCESS: Read -> proxy-message-396: Data via sidecar at Tue May  5 11:02:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-397: Data via sidecar at Tue May  5 11:02:28 2026
+SUCCESS: Read -> proxy-message-397: Data via sidecar at Tue May  5 11:02:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-398: Data via sidecar at Tue May  5 11:02:31 2026
+SUCCESS: Read -> proxy-message-398: Data via sidecar at Tue May  5 11:02:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-399: Data via sidecar at Tue May  5 11:02:34 2026
+SUCCESS: Read -> proxy-message-399: Data via sidecar at Tue May  5 11:02:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-400: Data via sidecar at Tue May  5 11:02:37 2026
+SUCCESS: Read -> proxy-message-400: Data via sidecar at Tue May  5 11:02:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-401: Data via sidecar at Tue May  5 11:02:40 2026
+SUCCESS: Read -> proxy-message-401: Data via sidecar at Tue May  5 11:02:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-402: Data via sidecar at Tue May  5 11:02:43 2026
+SUCCESS: Read -> proxy-message-402: Data via sidecar at Tue May  5 11:02:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-403: Data via sidecar at Tue May  5 11:02:46 2026
+SUCCESS: Read -> proxy-message-403: Data via sidecar at Tue May  5 11:02:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-404: Data via sidecar at Tue May  5 11:02:49 2026
+SUCCESS: Read -> proxy-message-404: Data via sidecar at Tue May  5 11:02:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-405: Data via sidecar at Tue May  5 11:02:52 2026
+SUCCESS: Read -> proxy-message-405: Data via sidecar at Tue May  5 11:02:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-406: Data via sidecar at Tue May  5 11:02:55 2026
+SUCCESS: Read -> proxy-message-406: Data via sidecar at Tue May  5 11:02:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-407: Data via sidecar at Tue May  5 11:02:58 2026
+SUCCESS: Read -> proxy-message-407: Data via sidecar at Tue May  5 11:02:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-408: Data via sidecar at Tue May  5 11:03:01 2026
+SUCCESS: Read -> proxy-message-408: Data via sidecar at Tue May  5 11:03:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-409: Data via sidecar at Tue May  5 11:03:04 2026
+SUCCESS: Read -> proxy-message-409: Data via sidecar at Tue May  5 11:03:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-410: Data via sidecar at Tue May  5 11:03:07 2026
+SUCCESS: Read -> proxy-message-410: Data via sidecar at Tue May  5 11:03:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-411: Data via sidecar at Tue May  5 11:03:10 2026
+SUCCESS: Read -> proxy-message-411: Data via sidecar at Tue May  5 11:03:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-412: Data via sidecar at Tue May  5 11:03:13 2026
+SUCCESS: Read -> proxy-message-412: Data via sidecar at Tue May  5 11:03:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-413: Data via sidecar at Tue May  5 11:03:16 2026
+SUCCESS: Read -> proxy-message-413: Data via sidecar at Tue May  5 11:03:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-414: Data via sidecar at Tue May  5 11:03:19 2026
+SUCCESS: Read -> proxy-message-414: Data via sidecar at Tue May  5 11:03:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-415: Data via sidecar at Tue May  5 11:03:22 2026
+SUCCESS: Read -> proxy-message-415: Data via sidecar at Tue May  5 11:03:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-416: Data via sidecar at Tue May  5 11:03:25 2026
+SUCCESS: Read -> proxy-message-416: Data via sidecar at Tue May  5 11:03:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-417: Data via sidecar at Tue May  5 11:03:28 2026
+SUCCESS: Read -> proxy-message-417: Data via sidecar at Tue May  5 11:03:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-418: Data via sidecar at Tue May  5 11:03:31 2026
+SUCCESS: Read -> proxy-message-418: Data via sidecar at Tue May  5 11:03:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-419: Data via sidecar at Tue May  5 11:03:34 2026
+SUCCESS: Read -> proxy-message-419: Data via sidecar at Tue May  5 11:03:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-420: Data via sidecar at Tue May  5 11:03:37 2026
+SUCCESS: Read -> proxy-message-420: Data via sidecar at Tue May  5 11:03:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-421: Data via sidecar at Tue May  5 11:03:40 2026
+SUCCESS: Read -> proxy-message-421: Data via sidecar at Tue May  5 11:03:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-422: Data via sidecar at Tue May  5 11:03:43 2026
+SUCCESS: Read -> proxy-message-422: Data via sidecar at Tue May  5 11:03:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-423: Data via sidecar at Tue May  5 11:03:46 2026
+SUCCESS: Read -> proxy-message-423: Data via sidecar at Tue May  5 11:03:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-424: Data via sidecar at Tue May  5 11:03:49 2026
+SUCCESS: Read -> proxy-message-424: Data via sidecar at Tue May  5 11:03:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-425: Data via sidecar at Tue May  5 11:03:52 2026
+SUCCESS: Read -> proxy-message-425: Data via sidecar at Tue May  5 11:03:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-426: Data via sidecar at Tue May  5 11:03:55 2026
+SUCCESS: Read -> proxy-message-426: Data via sidecar at Tue May  5 11:03:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-427: Data via sidecar at Tue May  5 11:03:58 2026
+SUCCESS: Read -> proxy-message-427: Data via sidecar at Tue May  5 11:03:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-428: Data via sidecar at Tue May  5 11:04:01 2026
+SUCCESS: Read -> proxy-message-428: Data via sidecar at Tue May  5 11:04:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-429: Data via sidecar at Tue May  5 11:04:04 2026
+SUCCESS: Read -> proxy-message-429: Data via sidecar at Tue May  5 11:04:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-430: Data via sidecar at Tue May  5 11:04:07 2026
+SUCCESS: Read -> proxy-message-430: Data via sidecar at Tue May  5 11:04:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-431: Data via sidecar at Tue May  5 11:04:10 2026
+SUCCESS: Read -> proxy-message-431: Data via sidecar at Tue May  5 11:04:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-432: Data via sidecar at Tue May  5 11:04:13 2026
+SUCCESS: Read -> proxy-message-432: Data via sidecar at Tue May  5 11:04:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-433: Data via sidecar at Tue May  5 11:04:16 2026
+SUCCESS: Read -> proxy-message-433: Data via sidecar at Tue May  5 11:04:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-434: Data via sidecar at Tue May  5 11:04:19 2026
+SUCCESS: Read -> proxy-message-434: Data via sidecar at Tue May  5 11:04:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-435: Data via sidecar at Tue May  5 11:04:22 2026
+SUCCESS: Read -> proxy-message-435: Data via sidecar at Tue May  5 11:04:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-436: Data via sidecar at Tue May  5 11:04:25 2026
+SUCCESS: Read -> proxy-message-436: Data via sidecar at Tue May  5 11:04:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-437: Data via sidecar at Tue May  5 11:04:28 2026
+SUCCESS: Read -> proxy-message-437: Data via sidecar at Tue May  5 11:04:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-438: Data via sidecar at Tue May  5 11:04:31 2026
+SUCCESS: Read -> proxy-message-438: Data via sidecar at Tue May  5 11:04:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-439: Data via sidecar at Tue May  5 11:04:34 2026
+SUCCESS: Read -> proxy-message-439: Data via sidecar at Tue May  5 11:04:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-440: Data via sidecar at Tue May  5 11:04:37 2026
+SUCCESS: Read -> proxy-message-440: Data via sidecar at Tue May  5 11:04:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-441: Data via sidecar at Tue May  5 11:04:40 2026
+SUCCESS: Read -> proxy-message-441: Data via sidecar at Tue May  5 11:04:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-442: Data via sidecar at Tue May  5 11:04:43 2026
+SUCCESS: Read -> proxy-message-442: Data via sidecar at Tue May  5 11:04:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-443: Data via sidecar at Tue May  5 11:04:46 2026
+SUCCESS: Read -> proxy-message-443: Data via sidecar at Tue May  5 11:04:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-444: Data via sidecar at Tue May  5 11:04:49 2026
+SUCCESS: Read -> proxy-message-444: Data via sidecar at Tue May  5 11:04:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-445: Data via sidecar at Tue May  5 11:04:52 2026
+SUCCESS: Read -> proxy-message-445: Data via sidecar at Tue May  5 11:04:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-446: Data via sidecar at Tue May  5 11:04:55 2026
+SUCCESS: Read -> proxy-message-446: Data via sidecar at Tue May  5 11:04:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-447: Data via sidecar at Tue May  5 11:04:58 2026
+SUCCESS: Read -> proxy-message-447: Data via sidecar at Tue May  5 11:04:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-448: Data via sidecar at Tue May  5 11:05:01 2026
+SUCCESS: Read -> proxy-message-448: Data via sidecar at Tue May  5 11:05:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-449: Data via sidecar at Tue May  5 11:05:04 2026
+SUCCESS: Read -> proxy-message-449: Data via sidecar at Tue May  5 11:05:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-450: Data via sidecar at Tue May  5 11:05:07 2026
+SUCCESS: Read -> proxy-message-450: Data via sidecar at Tue May  5 11:05:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-451: Data via sidecar at Tue May  5 11:05:10 2026
+SUCCESS: Read -> proxy-message-451: Data via sidecar at Tue May  5 11:05:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-452: Data via sidecar at Tue May  5 11:05:13 2026
+SUCCESS: Read -> proxy-message-452: Data via sidecar at Tue May  5 11:05:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-453: Data via sidecar at Tue May  5 11:05:16 2026
+SUCCESS: Read -> proxy-message-453: Data via sidecar at Tue May  5 11:05:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-454: Data via sidecar at Tue May  5 11:05:19 2026
+SUCCESS: Read -> proxy-message-454: Data via sidecar at Tue May  5 11:05:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-455: Data via sidecar at Tue May  5 11:05:22 2026
+SUCCESS: Read -> proxy-message-455: Data via sidecar at Tue May  5 11:05:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-456: Data via sidecar at Tue May  5 11:05:25 2026
+SUCCESS: Read -> proxy-message-456: Data via sidecar at Tue May  5 11:05:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-457: Data via sidecar at Tue May  5 11:05:28 2026
+SUCCESS: Read -> proxy-message-457: Data via sidecar at Tue May  5 11:05:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-458: Data via sidecar at Tue May  5 11:05:31 2026
+SUCCESS: Read -> proxy-message-458: Data via sidecar at Tue May  5 11:05:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-459: Data via sidecar at Tue May  5 11:05:34 2026
+SUCCESS: Read -> proxy-message-459: Data via sidecar at Tue May  5 11:05:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-460: Data via sidecar at Tue May  5 11:05:37 2026
+SUCCESS: Read -> proxy-message-460: Data via sidecar at Tue May  5 11:05:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-461: Data via sidecar at Tue May  5 11:05:40 2026
+SUCCESS: Read -> proxy-message-461: Data via sidecar at Tue May  5 11:05:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-462: Data via sidecar at Tue May  5 11:05:43 2026
+SUCCESS: Read -> proxy-message-462: Data via sidecar at Tue May  5 11:05:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-463: Data via sidecar at Tue May  5 11:05:46 2026
+SUCCESS: Read -> proxy-message-463: Data via sidecar at Tue May  5 11:05:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-464: Data via sidecar at Tue May  5 11:05:49 2026
+SUCCESS: Read -> proxy-message-464: Data via sidecar at Tue May  5 11:05:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-465: Data via sidecar at Tue May  5 11:05:52 2026
+SUCCESS: Read -> proxy-message-465: Data via sidecar at Tue May  5 11:05:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-466: Data via sidecar at Tue May  5 11:05:55 2026
+SUCCESS: Read -> proxy-message-466: Data via sidecar at Tue May  5 11:05:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-467: Data via sidecar at Tue May  5 11:05:58 2026
+SUCCESS: Read -> proxy-message-467: Data via sidecar at Tue May  5 11:05:58 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-468: Data via sidecar at Tue May  5 11:06:01 2026
+SUCCESS: Read -> proxy-message-468: Data via sidecar at Tue May  5 11:06:01 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-469: Data via sidecar at Tue May  5 11:06:04 2026
+SUCCESS: Read -> proxy-message-469: Data via sidecar at Tue May  5 11:06:04 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-470: Data via sidecar at Tue May  5 11:06:07 2026
+SUCCESS: Read -> proxy-message-470: Data via sidecar at Tue May  5 11:06:07 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-471: Data via sidecar at Tue May  5 11:06:10 2026
+SUCCESS: Read -> proxy-message-471: Data via sidecar at Tue May  5 11:06:10 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-472: Data via sidecar at Tue May  5 11:06:13 2026
+SUCCESS: Read -> proxy-message-472: Data via sidecar at Tue May  5 11:06:13 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-473: Data via sidecar at Tue May  5 11:06:16 2026
+SUCCESS: Read -> proxy-message-473: Data via sidecar at Tue May  5 11:06:16 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-474: Data via sidecar at Tue May  5 11:06:19 2026
+SUCCESS: Read -> proxy-message-474: Data via sidecar at Tue May  5 11:06:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-475: Data via sidecar at Tue May  5 11:06:22 2026
+SUCCESS: Read -> proxy-message-475: Data via sidecar at Tue May  5 11:06:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-476: Data via sidecar at Tue May  5 11:06:25 2026
+SUCCESS: Read -> proxy-message-476: Data via sidecar at Tue May  5 11:06:25 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-477: Data via sidecar at Tue May  5 11:06:28 2026
+SUCCESS: Read -> proxy-message-477: Data via sidecar at Tue May  5 11:06:28 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-478: Data via sidecar at Tue May  5 11:06:31 2026
+SUCCESS: Read -> proxy-message-478: Data via sidecar at Tue May  5 11:06:31 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-479: Data via sidecar at Tue May  5 11:06:34 2026
+SUCCESS: Read -> proxy-message-479: Data via sidecar at Tue May  5 11:06:34 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-480: Data via sidecar at Tue May  5 11:06:37 2026
+SUCCESS: Read -> proxy-message-480: Data via sidecar at Tue May  5 11:06:37 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-481: Data via sidecar at Tue May  5 11:06:40 2026
+SUCCESS: Read -> proxy-message-481: Data via sidecar at Tue May  5 11:06:40 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-482: Data via sidecar at Tue May  5 11:06:43 2026
+SUCCESS: Read -> proxy-message-482: Data via sidecar at Tue May  5 11:06:43 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-483: Data via sidecar at Tue May  5 11:06:46 2026
+SUCCESS: Read -> proxy-message-483: Data via sidecar at Tue May  5 11:06:46 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-484: Data via sidecar at Tue May  5 11:06:49 2026
+SUCCESS: Read -> proxy-message-484: Data via sidecar at Tue May  5 11:06:49 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-485: Data via sidecar at Tue May  5 11:06:52 2026
+SUCCESS: Read -> proxy-message-485: Data via sidecar at Tue May  5 11:06:52 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-486: Data via sidecar at Tue May  5 11:06:55 2026
+SUCCESS: Read -> proxy-message-486: Data via sidecar at Tue May  5 11:06:55 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-487: Data via sidecar at Tue May  5 11:06:59 2026
+SUCCESS: Read -> proxy-message-487: Data via sidecar at Tue May  5 11:06:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-488: Data via sidecar at Tue May  5 11:07:02 2026
+SUCCESS: Read -> proxy-message-488: Data via sidecar at Tue May  5 11:07:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-489: Data via sidecar at Tue May  5 11:07:05 2026
+SUCCESS: Read -> proxy-message-489: Data via sidecar at Tue May  5 11:07:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-490: Data via sidecar at Tue May  5 11:07:08 2026
+SUCCESS: Read -> proxy-message-490: Data via sidecar at Tue May  5 11:07:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-491: Data via sidecar at Tue May  5 11:07:11 2026
+SUCCESS: Read -> proxy-message-491: Data via sidecar at Tue May  5 11:07:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-492: Data via sidecar at Tue May  5 11:07:14 2026
+SUCCESS: Read -> proxy-message-492: Data via sidecar at Tue May  5 11:07:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-493: Data via sidecar at Tue May  5 11:07:17 2026
+SUCCESS: Read -> proxy-message-493: Data via sidecar at Tue May  5 11:07:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-494: Data via sidecar at Tue May  5 11:07:20 2026
+SUCCESS: Read -> proxy-message-494: Data via sidecar at Tue May  5 11:07:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-495: Data via sidecar at Tue May  5 11:07:23 2026
+SUCCESS: Read -> proxy-message-495: Data via sidecar at Tue May  5 11:07:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-496: Data via sidecar at Tue May  5 11:07:26 2026
+SUCCESS: Read -> proxy-message-496: Data via sidecar at Tue May  5 11:07:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-497: Data via sidecar at Tue May  5 11:07:29 2026
+SUCCESS: Read -> proxy-message-497: Data via sidecar at Tue May  5 11:07:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-498: Data via sidecar at Tue May  5 11:07:32 2026
+SUCCESS: Read -> proxy-message-498: Data via sidecar at Tue May  5 11:07:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-499: Data via sidecar at Tue May  5 11:07:35 2026
+SUCCESS: Read -> proxy-message-499: Data via sidecar at Tue May  5 11:07:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-500: Data via sidecar at Tue May  5 11:07:38 2026
+SUCCESS: Read -> proxy-message-500: Data via sidecar at Tue May  5 11:07:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-501: Data via sidecar at Tue May  5 11:07:41 2026
+SUCCESS: Read -> proxy-message-501: Data via sidecar at Tue May  5 11:07:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-502: Data via sidecar at Tue May  5 11:07:44 2026
+SUCCESS: Read -> proxy-message-502: Data via sidecar at Tue May  5 11:07:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-503: Data via sidecar at Tue May  5 11:07:47 2026
+SUCCESS: Read -> proxy-message-503: Data via sidecar at Tue May  5 11:07:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-504: Data via sidecar at Tue May  5 11:07:50 2026
+SUCCESS: Read -> proxy-message-504: Data via sidecar at Tue May  5 11:07:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-505: Data via sidecar at Tue May  5 11:07:53 2026
+SUCCESS: Read -> proxy-message-505: Data via sidecar at Tue May  5 11:07:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-506: Data via sidecar at Tue May  5 11:07:56 2026
+SUCCESS: Read -> proxy-message-506: Data via sidecar at Tue May  5 11:07:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-507: Data via sidecar at Tue May  5 11:07:59 2026
+SUCCESS: Read -> proxy-message-507: Data via sidecar at Tue May  5 11:07:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-508: Data via sidecar at Tue May  5 11:08:02 2026
+SUCCESS: Read -> proxy-message-508: Data via sidecar at Tue May  5 11:08:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-509: Data via sidecar at Tue May  5 11:08:05 2026
+SUCCESS: Read -> proxy-message-509: Data via sidecar at Tue May  5 11:08:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-510: Data via sidecar at Tue May  5 11:08:08 2026
+SUCCESS: Read -> proxy-message-510: Data via sidecar at Tue May  5 11:08:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-511: Data via sidecar at Tue May  5 11:08:11 2026
+SUCCESS: Read -> proxy-message-511: Data via sidecar at Tue May  5 11:08:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-512: Data via sidecar at Tue May  5 11:08:14 2026
+SUCCESS: Read -> proxy-message-512: Data via sidecar at Tue May  5 11:08:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-513: Data via sidecar at Tue May  5 11:08:17 2026
+SUCCESS: Read -> proxy-message-513: Data via sidecar at Tue May  5 11:08:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-514: Data via sidecar at Tue May  5 11:08:20 2026
+SUCCESS: Read -> proxy-message-514: Data via sidecar at Tue May  5 11:08:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-515: Data via sidecar at Tue May  5 11:08:23 2026
+SUCCESS: Read -> proxy-message-515: Data via sidecar at Tue May  5 11:08:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-516: Data via sidecar at Tue May  5 11:08:26 2026
+SUCCESS: Read -> proxy-message-516: Data via sidecar at Tue May  5 11:08:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-517: Data via sidecar at Tue May  5 11:08:29 2026
+SUCCESS: Read -> proxy-message-517: Data via sidecar at Tue May  5 11:08:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-518: Data via sidecar at Tue May  5 11:08:32 2026
+SUCCESS: Read -> proxy-message-518: Data via sidecar at Tue May  5 11:08:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-519: Data via sidecar at Tue May  5 11:08:35 2026
+SUCCESS: Read -> proxy-message-519: Data via sidecar at Tue May  5 11:08:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-520: Data via sidecar at Tue May  5 11:08:38 2026
+SUCCESS: Read -> proxy-message-520: Data via sidecar at Tue May  5 11:08:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-521: Data via sidecar at Tue May  5 11:08:41 2026
+SUCCESS: Read -> proxy-message-521: Data via sidecar at Tue May  5 11:08:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-522: Data via sidecar at Tue May  5 11:08:44 2026
+SUCCESS: Read -> proxy-message-522: Data via sidecar at Tue May  5 11:08:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-523: Data via sidecar at Tue May  5 11:08:47 2026
+SUCCESS: Read -> proxy-message-523: Data via sidecar at Tue May  5 11:08:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-524: Data via sidecar at Tue May  5 11:08:50 2026
+SUCCESS: Read -> proxy-message-524: Data via sidecar at Tue May  5 11:08:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-525: Data via sidecar at Tue May  5 11:08:53 2026
+SUCCESS: Read -> proxy-message-525: Data via sidecar at Tue May  5 11:08:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-526: Data via sidecar at Tue May  5 11:08:56 2026
+SUCCESS: Read -> proxy-message-526: Data via sidecar at Tue May  5 11:08:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-527: Data via sidecar at Tue May  5 11:08:59 2026
+SUCCESS: Read -> proxy-message-527: Data via sidecar at Tue May  5 11:08:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-528: Data via sidecar at Tue May  5 11:09:02 2026
+SUCCESS: Read -> proxy-message-528: Data via sidecar at Tue May  5 11:09:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-529: Data via sidecar at Tue May  5 11:09:05 2026
+SUCCESS: Read -> proxy-message-529: Data via sidecar at Tue May  5 11:09:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-530: Data via sidecar at Tue May  5 11:09:08 2026
+SUCCESS: Read -> proxy-message-530: Data via sidecar at Tue May  5 11:09:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-531: Data via sidecar at Tue May  5 11:09:11 2026
+SUCCESS: Read -> proxy-message-531: Data via sidecar at Tue May  5 11:09:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-532: Data via sidecar at Tue May  5 11:09:14 2026
+SUCCESS: Read -> proxy-message-532: Data via sidecar at Tue May  5 11:09:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-533: Data via sidecar at Tue May  5 11:09:17 2026
+SUCCESS: Read -> proxy-message-533: Data via sidecar at Tue May  5 11:09:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-534: Data via sidecar at Tue May  5 11:09:20 2026
+SUCCESS: Read -> proxy-message-534: Data via sidecar at Tue May  5 11:09:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-535: Data via sidecar at Tue May  5 11:09:23 2026
+SUCCESS: Read -> proxy-message-535: Data via sidecar at Tue May  5 11:09:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-536: Data via sidecar at Tue May  5 11:09:26 2026
+SUCCESS: Read -> proxy-message-536: Data via sidecar at Tue May  5 11:09:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-537: Data via sidecar at Tue May  5 11:09:29 2026
+SUCCESS: Read -> proxy-message-537: Data via sidecar at Tue May  5 11:09:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-538: Data via sidecar at Tue May  5 11:09:32 2026
+SUCCESS: Read -> proxy-message-538: Data via sidecar at Tue May  5 11:09:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-539: Data via sidecar at Tue May  5 11:09:35 2026
+SUCCESS: Read -> proxy-message-539: Data via sidecar at Tue May  5 11:09:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-540: Data via sidecar at Tue May  5 11:09:38 2026
+SUCCESS: Read -> proxy-message-540: Data via sidecar at Tue May  5 11:09:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-541: Data via sidecar at Tue May  5 11:09:41 2026
+SUCCESS: Read -> proxy-message-541: Data via sidecar at Tue May  5 11:09:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-542: Data via sidecar at Tue May  5 11:09:44 2026
+SUCCESS: Read -> proxy-message-542: Data via sidecar at Tue May  5 11:09:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-543: Data via sidecar at Tue May  5 11:09:47 2026
+SUCCESS: Read -> proxy-message-543: Data via sidecar at Tue May  5 11:09:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-544: Data via sidecar at Tue May  5 11:09:50 2026
+SUCCESS: Read -> proxy-message-544: Data via sidecar at Tue May  5 11:09:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-545: Data via sidecar at Tue May  5 11:09:53 2026
+SUCCESS: Read -> proxy-message-545: Data via sidecar at Tue May  5 11:09:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-546: Data via sidecar at Tue May  5 11:09:56 2026
+SUCCESS: Read -> proxy-message-546: Data via sidecar at Tue May  5 11:09:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-547: Data via sidecar at Tue May  5 11:09:59 2026
+SUCCESS: Read -> proxy-message-547: Data via sidecar at Tue May  5 11:09:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-548: Data via sidecar at Tue May  5 11:10:02 2026
+SUCCESS: Read -> proxy-message-548: Data via sidecar at Tue May  5 11:10:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-549: Data via sidecar at Tue May  5 11:10:05 2026
+SUCCESS: Read -> proxy-message-549: Data via sidecar at Tue May  5 11:10:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-550: Data via sidecar at Tue May  5 11:10:08 2026
+SUCCESS: Read -> proxy-message-550: Data via sidecar at Tue May  5 11:10:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-551: Data via sidecar at Tue May  5 11:10:11 2026
+SUCCESS: Read -> proxy-message-551: Data via sidecar at Tue May  5 11:10:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-552: Data via sidecar at Tue May  5 11:10:14 2026
+SUCCESS: Read -> proxy-message-552: Data via sidecar at Tue May  5 11:10:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-553: Data via sidecar at Tue May  5 11:10:17 2026
+SUCCESS: Read -> proxy-message-553: Data via sidecar at Tue May  5 11:10:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-554: Data via sidecar at Tue May  5 11:10:20 2026
+SUCCESS: Read -> proxy-message-554: Data via sidecar at Tue May  5 11:10:20 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-555: Data via sidecar at Tue May  5 11:10:23 2026
+SUCCESS: Read -> proxy-message-555: Data via sidecar at Tue May  5 11:10:23 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-556: Data via sidecar at Tue May  5 11:10:26 2026
+SUCCESS: Read -> proxy-message-556: Data via sidecar at Tue May  5 11:10:26 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-557: Data via sidecar at Tue May  5 11:10:29 2026
+SUCCESS: Read -> proxy-message-557: Data via sidecar at Tue May  5 11:10:29 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-558: Data via sidecar at Tue May  5 11:10:32 2026
+SUCCESS: Read -> proxy-message-558: Data via sidecar at Tue May  5 11:10:32 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-559: Data via sidecar at Tue May  5 11:10:35 2026
+SUCCESS: Read -> proxy-message-559: Data via sidecar at Tue May  5 11:10:35 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-560: Data via sidecar at Tue May  5 11:10:38 2026
+SUCCESS: Read -> proxy-message-560: Data via sidecar at Tue May  5 11:10:38 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-561: Data via sidecar at Tue May  5 11:10:41 2026
+SUCCESS: Read -> proxy-message-561: Data via sidecar at Tue May  5 11:10:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-562: Data via sidecar at Tue May  5 11:10:44 2026
+SUCCESS: Read -> proxy-message-562: Data via sidecar at Tue May  5 11:10:44 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-563: Data via sidecar at Tue May  5 11:10:47 2026
+SUCCESS: Read -> proxy-message-563: Data via sidecar at Tue May  5 11:10:47 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-564: Data via sidecar at Tue May  5 11:10:50 2026
+SUCCESS: Read -> proxy-message-564: Data via sidecar at Tue May  5 11:10:50 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-565: Data via sidecar at Tue May  5 11:10:53 2026
+SUCCESS: Read -> proxy-message-565: Data via sidecar at Tue May  5 11:10:53 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-566: Data via sidecar at Tue May  5 11:10:56 2026
+SUCCESS: Read -> proxy-message-566: Data via sidecar at Tue May  5 11:10:56 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-567: Data via sidecar at Tue May  5 11:10:59 2026
+SUCCESS: Read -> proxy-message-567: Data via sidecar at Tue May  5 11:10:59 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-568: Data via sidecar at Tue May  5 11:11:02 2026
+SUCCESS: Read -> proxy-message-568: Data via sidecar at Tue May  5 11:11:02 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-569: Data via sidecar at Tue May  5 11:11:05 2026
+SUCCESS: Read -> proxy-message-569: Data via sidecar at Tue May  5 11:11:05 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-570: Data via sidecar at Tue May  5 11:11:08 2026
+SUCCESS: Read -> proxy-message-570: Data via sidecar at Tue May  5 11:11:08 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-571: Data via sidecar at Tue May  5 11:11:11 2026
+SUCCESS: Read -> proxy-message-571: Data via sidecar at Tue May  5 11:11:11 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-572: Data via sidecar at Tue May  5 11:11:14 2026
+SUCCESS: Read -> proxy-message-572: Data via sidecar at Tue May  5 11:11:14 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-573: Data via sidecar at Tue May  5 11:11:17 2026
+SUCCESS: Read -> proxy-message-573: Data via sidecar at Tue May  5 11:11:17 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-574: Data via sidecar at Tue May  5 11:11:20 2026
+SUCCESS: Read -> proxy-message-574: Data via sidecar at Tue May  5 11:11:20 2026
+----------------------------------------

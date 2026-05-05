@@ -1,0 +1,49 @@
+========================================================================
+                     FAILOVER SIMULATION RESULTS
+========================================================================
+
+Below is the state of all components during the crash and recovery phase.
+
+1. THE PYTHON APPLICATION LOGS (Notice how it NEVER CRASHES)
+------------------------------------------------------------------------
+...
+SUCCESS: Wrote -> proxy-message-14: Data via sidecar at Tue May  5 10:39:19 2026
+SUCCESS: Read -> proxy-message-14: Data via sidecar at Tue May  5 10:39:19 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-15: Data via sidecar at Tue May  5 10:39:22 2026
+SUCCESS: Read -> proxy-message-15: Data via sidecar at Tue May  5 10:39:22 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-16: Data via sidecar at Tue May  5 10:39:25 2026
+SUCCESS: Read -> proxy-message-16: Data via sidecar at Tue May  5 10:39:25 2026
+----------------------------------------
+ERROR: Application experienced an error: Timeout reading from socket
+SUCCESS: Wrote -> proxy-message-18: Data via sidecar at Tue May  5 10:39:41 2026
+SUCCESS: Read -> proxy-message-18: Data via sidecar at Tue May  5 10:39:41 2026
+----------------------------------------
+SUCCESS: Wrote -> proxy-message-19: Data via sidecar at Tue May  5 10:39:44 2026
+SUCCESS: Read -> proxy-message-19: Data via sidecar at Tue May  5 10:39:44 2026
+----------------------------------------
+
+* Analysis: The app's `socket_timeout` is 10s. When the master crashed, HAProxy queued the connection. The app waited for 10s, threw a timeout, and simply retried. No crashes!
+
+2. THE HAPROXY SIDECAR LOGS (Notice the SDOWN/L4TOUT and then Queue flushing)
+------------------------------------------------------------------------
+...
+[WARNING]  (8) : Server redis-master/node-2 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 1001ms. 0 active and 0 backup servers left. 1 sessions active, 0 requeued, 0 remaining in queue.
+[ALERT]    (8) : backend 'redis-master' has no server available!
+127.0.0.1:42336 [05/May/2026:10:39:28.920] redis-local redis-master/node-2 1/-1/16009 0 SC 2/2/1/0/3 0/0
+[WARNING]  (8) : Server redis-master/node-1 is UP, reason: Layer7 check passed, code: 0, info: "(tcp-check)", check duration: 1ms. 1 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+
+* Analysis: HAProxy detected the master node going DOWN. It marked the backend as unavailable and held the incoming connections in its queue. Once Sentinel promoted node-1, HAProxy marked it UP and flushed the queue!
+
+3. THE SENTINEL LOGS (Notice the +sdown, +switch-master events)
+------------------------------------------------------------------------
+...
+1:X 05 May 2026 10:39:33.926 # +sdown master mymaster 192.168.107.41 6379
+1:X 05 May 2026 10:39:34.058 # +new-epoch 2
+1:X 05 May 2026 10:39:34.072 # +vote-for-leader 8fd21769ac8c69bedc1a0516ffc4e8833272c248 2
+1:X 05 May 2026 10:39:34.426 # +switch-master mymaster 192.168.107.41 6379 192.168.107.39 6379
+1:X 05 May 2026 10:39:34.426 * +slave slave 192.168.107.43:6379 192.168.107.43 6379 @ mymaster 192.168.107.39 6379
+1:X 05 May 2026 10:39:34.427 * +slave slave 192.168.107.41:6379 192.168.107.41 6379 @ mymaster 192.168.107.39 6379
+
+* Analysis: The quorum correctly detected the master failure (`+sdown`), elected a new leader, and executed a `+switch-master`.

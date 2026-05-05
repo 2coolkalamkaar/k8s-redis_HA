@@ -1,0 +1,31 @@
+Current Master Host from Sentinel: redis-node-0.redis-headless-svc
+Current Master Pod: redis-node-0
+Deleting redis-node-0...
+pod "redis-node-0" deleted from default namespace
+Waiting for failover to complete...
+Failover successful!
+New Master Host: 192.168.107.41
+New Master Pod: 192
+Time taken for failover: 6.91855 seconds
+------------------------------------------------
+Recent App Logs showing the disruption:
+Wrote to Master -> message-47: Hello from k8s at Tue May  5 09:53:10 2026
+Read from Replica -> message-47: Hello from k8s at Tue May  5 09:53:10 2026
+----------------------------------------
+Wrote to Master -> message-48: Hello from k8s at Tue May  5 09:53:13 2026
+Read from Replica -> message-48: Hello from k8s at Tue May  5 09:53:13 2026
+----------------------------------------
+Wrote to Master -> message-49: Hello from k8s at Tue May  5 09:53:16 2026
+Read from Replica -> message-49: Hello from k8s at Tue May  5 09:53:16 2026
+----------------------------------------
+Wrote to Master -> message-50: Hello from k8s at Tue May  5 09:53:19 2026
+Read from Replica -> message-50: Hello from k8s at Tue May  5 09:53:19 2026
+----------------------------------------
+Wrote to Master -> message-51: Hello from k8s at Tue May  5 09:53:22 2026
+Read from Replica -> message-51: Hello from k8s at Tue May  5 09:53:22 2026
+----------------------------------------
+Error connecting/writing to Redis: Error -2 connecting to redis-node-0.redis-headless-svc:6379. Name does not resolve.
+Wrote to Master -> message-53: Hello from k8s at Tue May  5 09:53:28 2026
+Read from Replica -> message-53: None
+----------------------------------------
+Error connecting/writing to Redis: No master found for 'mymaster'

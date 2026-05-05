@@ -1,0 +1,44 @@
+1:X 05 May 2026 10:42:55.660 * oO0OoO0OoO0Oo Redis is starting oO0OoO0OoO0Oo
+1:X 05 May 2026 10:42:55.661 * Redis version=7.4.8, bits=64, commit=00000000, modified=0, pid=1, just started
+1:X 05 May 2026 10:42:55.661 * Configuration loaded
+1:X 05 May 2026 10:42:55.661 * Increased maximum number of open files to 10032 (it was originally set to 1024).
+1:X 05 May 2026 10:42:55.661 * monotonic clock: POSIX clock_gettime
+1:X 05 May 2026 10:42:55.662 * Running mode=sentinel, port=26379.
+1:X 05 May 2026 10:42:55.662 * Sentinel ID is 39124db7be40aad14ff306b552e83c508ede4629
+1:X 05 May 2026 10:42:55.662 # +monitor master mymaster 192.168.107.39 6379 quorum 2
+1:X 05 May 2026 10:42:58.474 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:42:58.474 # +new-epoch 3
+1:X 05 May 2026 10:42:58.487 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:42:58.487 # +vote-for-leader 8fd21769ac8c69bedc1a0516ffc4e8833272c248 3
+1:X 05 May 2026 10:42:59.207 # +config-update-from sentinel 8fd21769ac8c69bedc1a0516ffc4e8833272c248 192.168.107.43 26379 @ mymaster 192.168.107.39 6379
+1:X 05 May 2026 10:42:59.207 # +switch-master mymaster 192.168.107.39 6379 redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:42:59.208 * +slave slave 192.168.107.41:6379 192.168.107.41 6379 @ mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:42:59.208 * +slave slave 192.168.107.39:6379 192.168.107.39 6379 @ mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:42:59.218 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:43:04.211 # +sdown slave 192.168.107.41:6379 192.168.107.41 6379 @ mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:43:04.211 # +sdown slave 192.168.107.39:6379 192.168.107.39 6379 @ mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:43:47.780 # Failed to resolve hostname 'redis-node-0.redis-headless-svc'
+1:X 05 May 2026 10:43:48.827 # Failed to resolve hostname 'redis-node-0.redis-headless-svc'
+1:X 05 May 2026 10:43:52.048 * +sentinel-address-switch master mymaster redis-node-0.redis-headless-svc 6379 ip 192.168.107.49 port 26379 for 8fd21769ac8c69bedc1a0516ffc4e8833272c248
+1:X 05 May 2026 10:43:52.080 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:43:52.812 # +sdown master mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:43:52.948 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:43:52.948 # +new-epoch 4
+1:X 05 May 2026 10:43:52.962 * Sentinel new configuration saved on disk
+1:X 05 May 2026 10:43:52.962 # +vote-for-leader f935d4463f445cd7d82ad293942599903b252e72 4
+1:X 05 May 2026 10:43:53.955 # +odown master mymaster redis-node-0.redis-headless-svc 6379 #quorum 2/2
+1:X 05 May 2026 10:43:53.955 * Next failover delay: I will not start a failover before Tue May  5 10:44:13 2026
+1:X 05 May 2026 10:44:03.955 * +reboot master mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:44:04.045 # -sdown master mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 10:44:04.045 # -odown master mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 11:11:05.864 # Failed to resolve hostname 'redis-node-0.redis-headless-svc'
+1:X 05 May 2026 11:11:06.861 # Failed to resolve hostname 'redis-node-0.redis-headless-svc'
+1:X 05 May 2026 11:11:10.248 * +sentinel-address-switch master mymaster redis-node-0.redis-headless-svc 6379 ip 192.168.107.50 port 26379 for 8fd21769ac8c69bedc1a0516ffc4e8833272c248
+1:X 05 May 2026 11:11:10.265 * Sentinel new configuration saved on disk
+1:X 05 May 2026 11:11:10.892 # +sdown master mymaster redis-node-0.redis-headless-svc 6379
+1:X 05 May 2026 11:11:11.066 * Sentinel new configuration saved on disk
+1:X 05 May 2026 11:11:11.066 # +new-epoch 5
+1:X 05 May 2026 11:11:11.091 * Sentinel new configuration saved on disk
+1:X 05 May 2026 11:11:11.091 # +vote-for-leader f935d4463f445cd7d82ad293942599903b252e72 5
+1:X 05 May 2026 11:11:12.031 # +odown master mymaster redis-node-0.redis-headless-svc 6379 #quorum 2/2
+1:X 05 May 2026 11:11:12.031 * Next failover delay: I will not start a failover before Tue May  5 11:11:31 2026

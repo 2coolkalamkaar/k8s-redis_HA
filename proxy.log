@@ -1,0 +1,11 @@
+[NOTICE]   (1) : New worker (8) forked
+[NOTICE]   (1) : Loading success.
+Server redis-master/node-0 is DOWN, reason: Layer7 timeout, info: " at step 4 of tcp-check (expect string 'role:master')", check duration: 1001ms. 2 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server redis-master/node-0 is DOWN, reason: Layer7 timeout, info: " at step 4 of tcp-check (expect string 'role:master')", check duration: 1001ms. 2 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+127.0.0.1:60498 [05/May/2026:10:42:38.660] redis-local redis-master/node-1 1/0/15022 290 -- 1/1/0/0/0 0/0
+[WARNING]  (8) : Server redis-master/node-1 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 1000ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server redis-master/node-1 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 1000ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+[WARNING]  (8) : Server redis-master/node-0 is UP, reason: Layer7 check passed, code: 0, info: "(tcp-check)", check duration: 0ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+Server redis-master/node-0 is UP, reason: Layer7 check passed, code: 0, info: "(tcp-check)", check duration: 0ms. 2 active and 0 backup servers online. 0 sessions requeued, 0 total in queue.
+[WARNING]  (8) : Server redis-master/node-0 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 1001ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.
+Server redis-master/node-0 is DOWN, reason: Layer4 timeout, info: " at initial connection step of tcp-check", check duration: 1001ms. 1 active and 0 backup servers left. 0 sessions active, 0 requeued, 0 remaining in queue.

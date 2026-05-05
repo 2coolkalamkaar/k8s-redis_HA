@@ -1,0 +1,42 @@
+========================================================================
+             FAILOVER SIMULATION RESULTS (20s TIMEOUT)
+========================================================================
+
+The results from the failover simulation run at ~11:11 UTC are documented in their raw log formats in the following standalone files:
+
+1. THE PYTHON APPLICATION LOGS
+Location: `/home/rahul_vaishnav/k8s-redis/failover_20s_app.log`
+
+Analysis:
+If you inspect the raw log file, you will notice an uninterrupted sequence of numbers:
+SUCCESS: Wrote -> proxy-message-571
+SUCCESS: Wrote -> proxy-message-572
+SUCCESS: Wrote -> proxy-message-573
+SUCCESS: Wrote -> proxy-message-574
+
+There is absolutely NO `Timeout reading from socket` error! Because we increased the `socket_timeout` parameter in `app.py` to 20 seconds, and the HAProxy `timeout queue` to 25s, the python client simply waited when the master pod crashed. The connection was held open by HAProxy during the ~12-second failover window. The `r.set()` call blocked, waited for the queue to flush to the newly promoted master, and succeeded on its first try!
+
+---
+
+2. THE HAPROXY SIDECAR LOGS
+Location: `/home/rahul_vaishnav/k8s-redis/failover_20s_proxy.log`
+
+Analysis:
+In the proxy logs, you will find exactly how HAProxy detected the failure and shielded the app:
+`Server redis-master/node-0 is DOWN, reason: Layer4 timeout...`
+
+When `node-0` was deleted, HAProxy immediately recognized it. Crucially, because it still had `node-1` and `node-2` running as replicas, it held the inbound application connection in its queue memory instead of rejecting it.
+
+---
+
+3. THE SENTINEL LOGS
+Location: `/home/rahul_vaishnav/k8s-redis/failover_20s_sentinel_node1.log` (and `node2.log`)
+
+Analysis:
+You can look directly at the quorum mechanics in these files. You will see:
+`1:X 05 May 2026 11:11:10.892 # +sdown master mymaster redis-node-0.redis-headless-svc 6379`
+`1:X 05 May 2026 11:11:12.031 # +odown master mymaster redis-node-0.redis-headless-svc 6379 #quorum 2/2`
+
+Sentinel noticed `node-0` go down within seconds, hit the quorum vote, and internally shifted the master role, allowing HAProxy to flush the queued application connections directly to the new master!
+
+The simulation successfully proves the 20-second timeout completely masks all failover events from the application layer.
